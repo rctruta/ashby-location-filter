@@ -219,7 +219,8 @@ manifest_output: docs/data/manifest.json
 
 ## Repository Guardrails & Integrity
 This repository adheres to strict agent and human pair-programming contracts documented in `AGENTS.md`:
-- `pre-commit` and `pre-push` hooks enforce clean trees, conventional commits, secret detection, and test suite passage.
+- `pre-commit` and `pre-push` hooks enforce clean trees, conventional commits, secret detection (`gitleaks`), Ruff Bandit (`S`) SAST rules, and test suite passage.
+- CI enforces **Level 4 security posture** via [`ai-sec-gate`](https://github.com/rctruta/ai-sec-gate) (`uvx ai-sec-gate check . --prove --with-deps-audit --min-level 4`), SHA-pinned GitHub Actions, and `pip-audit` dependency checks.
 - Run gate proof suite: `sh .gates/tests/prove_gates.sh`.
 - Run pytest suite: `uv run pytest`.
 - Run Node.js normalizer & MCP test suite: `npm test`.
@@ -227,8 +228,7 @@ This repository adheres to strict agent and human pair-programming contracts doc
 ---
 
 ## Future Roadmap
-- **UI-Based Company Persistence:** Allow users to add, pin, and persist custom Ashby company boards directly from the browser UI alongside daily repository snapshots.
-- **Additional ATS Normalizer Adapters:** Extend canonical location normalization and scope classification adapters to Greenhouse and Lever feeds.
+- **Additional ATS Normalizer Adapters:** Explore dedicated geocoding/NLP adapters for unstructured ATS feeds such as Greenhouse and Lever.
 
 ---
 
