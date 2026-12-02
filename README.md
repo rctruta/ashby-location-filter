@@ -1,6 +1,7 @@
 # ashby-location-filter
 
 [![CI](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml)
+[![ai-sec-gate L4](https://img.shields.io/github/actions/workflow/status/rctruta/ashby-location-filter/ci.yml?branch=main&label=ai-sec-gate%20L4)](https://github.com/rctruta/ai-sec-gate)
 [![Snapshots Sync](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml)
 [![Version](https://img.shields.io/github/package-json/v/rctruta/ashby-location-filter?label=version&color=blue)](https://github.com/rctruta/ashby-location-filter/blob/main/package.json)
 [![npm](https://img.shields.io/npm/v/ashby-location-filter?color=cb3837&logo=npm)](https://www.npmjs.com/package/ashby-location-filter)

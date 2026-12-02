@@ -45,15 +45,16 @@ def fetch_company_jobs(slug: str) -> tuple[int, dict]:
         }
 
     url = resolve_endpoint(slug)
-    if not url:
+    if not url or urllib.parse.urlparse(url).scheme != "https":
         return 400, {"error": "Invalid company slug or missing configuration"}
 
-    req = urllib.request.Request(
+    # Scheme is strictly validated as https above.
+    req = urllib.request.Request(  # noqa: S310
         url,
         headers={"User-Agent": "ashby-location-filter/1.0"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=10) as resp:
+        with urllib.request.urlopen(req, timeout=10) as resp:  # noqa: S310
             data = json.loads(resp.read().decode("utf-8"))
             jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
             return 200, {

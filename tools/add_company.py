@@ -41,12 +41,15 @@ def extract_slug(input_str: str) -> str:
 
 def validate_ashby_endpoint(api_url: str) -> tuple[bool, str, dict[str, Any] | None]:
     """Test if an Ashby posting endpoint is valid and returns listed jobs."""
+    if urllib.parse.urlparse(api_url).scheme != "https":
+        return False, "Refusing non-HTTPS endpoint URL.", None
     try:
-        req = urllib.request.Request(
+        # Scheme is strictly validated as https above.
+        req = urllib.request.Request(  # noqa: S310
             api_url,
             headers={"User-Agent": "ashby-location-filter/1.0"},
         )
-        with urllib.request.urlopen(req, timeout=15) as resp:
+        with urllib.request.urlopen(req, timeout=15) as resp:  # noqa: S310
             data = json.loads(resp.read().decode("utf-8"))
             if not isinstance(data, dict) or "jobs" not in data:
                 return False, "Response is not a valid Ashby job board payload (missing 'jobs' array).", None
