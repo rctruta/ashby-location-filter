@@ -28,8 +28,9 @@ try {
 }
 
 // Recruiter decorator removal pattern: (HQ), [Hybrid], (Office), [Remote], etc.
+// Leading/trailing whitespace is normalized by stripDecorators() to avoid O(N^2) backtracking.
 const DECORATORS_REGEX =
-  /\s*(\[[^\]]*\]|\((?:hq|headquarters|office|tech hub|hybrid|remote|onsite|on-site|americas|emea|apac|latam|flex)[^)]*\))\s*/gi;
+  /\[[^\]]*\]|\((?:hq|headquarters|office|tech hub|hybrid|remote|onsite|on-site|americas|emea|apac|latam|flex)[^)]*\)/gi;
 
 // ============================================================================
 // 2. Normalization Functions
@@ -176,8 +177,8 @@ export function normalizeMetro(rawName, locality = null, country = null, region 
     candidate = parts[0].trim();
   }
 
-  // Remove trailing parentheticals
-  candidate = candidate.replace(/\s*\([^)]*\)/g, "").trim();
+  // Remove trailing parentheticals without unanchored leading \s* (avoids O(N^2) ReDoS)
+  candidate = candidate.replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
 
   // If candidate is a country name or alias, fall back to postal locality
   if (country) {
