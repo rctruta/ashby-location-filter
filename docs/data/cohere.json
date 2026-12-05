@@ -3,86 +3,9 @@
   "board": "Cohere",
   "provider": "Ashby",
   "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
-  "downloaded": "2026-11-24"
+  "downloaded": "2026-12-05"
  },
  "jobs": [
-  {
-   "id": "7133d205-5421-4336-a8e2-6037b5f55073",
-   "title": "Senior Full-Stack Engineer, Annotation Platform ",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Remote",
-   "location": "Toronto",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    },
-    {
-     "location": "United States",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "United States",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Vancouver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "British Columbia",
-       "addressCountry": "Canada",
-       "addressLocality": "Vancouver"
-      }
-     }
-    },
-    {
-     "location": "Ottawa",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Ottawa"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/7133d205-5421-4336-a8e2-6037b5f55073",
-   "isListed": true
-  },
   {
    "id": "3136a5a5-06fd-4c82-8b72-a43467e6b128",
    "title": "Member of Technical Staff, Modeling",
@@ -153,7 +76,7 @@
   },
   {
    "id": "443368a3-6276-4b90-9671-27fed40fd6d2",
-   "title": "Senior Member of Technical Staff, Multimodal AI",
+   "title": "Member of Technical Staff, Multimodal AI",
    "department": "Modeling",
    "team": "Pre-Training",
    "workplaceType": "Remote",
@@ -846,41 +769,12 @@
    },
    "secondaryLocations": [
     {
-     "location": "Brussels",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Belgium",
-       "addressLocality": "Brussels"
-      }
-     }
-    },
-    {
-     "location": "Munich",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Bavaria",
-       "addressCountry": "Germany",
-       "addressLocality": "Munich"
-      }
-     }
-    },
-    {
      "location": "London",
      "address": {
       "postalAddress": {
        "addressRegion": "London",
        "addressCountry": "United Kingdom",
        "addressLocality": "London"
-      }
-     }
-    },
-    {
-     "location": "Edinburgh",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Edinburgh",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "Edinburgh"
       }
      }
     },
@@ -912,28 +806,12 @@
      }
     },
     {
-     "location": "France",
+     "location": "Prague",
      "address": {
       "postalAddress": {
-       "addressCountry": "France"
-      }
-     }
-    },
-    {
-     "location": "Frankfurt",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Hesse",
-       "addressCountry": "Germany",
-       "addressLocality": "Frankfurt"
-      }
-     }
-    },
-    {
-     "location": "Germany",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Germany"
+       "addressRegion": "Prague",
+       "addressCountry": "Czech Republic",
+       "addressLocality": "Prague"
       }
      }
     }
@@ -1159,99 +1037,6 @@
    "isListed": true
   },
   {
-   "id": "b0bcef37-1d20-414f-aade-c54942d63df9",
-   "title": "Forward Deployed Engineer, Agentic Platform",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Remote",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "New Jersey",
-     "address": {
-      "postalAddress": {}
-     }
-    },
-    {
-     "location": "Boston",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Massachusetts",
-       "addressCountry": "United States",
-       "addressLocality": "Boston"
-      }
-     }
-    },
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Washington, DC",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington, DC",
-       "addressCountry": "United States",
-       "addressLocality": "Washington, DC"
-      }
-     }
-    },
-    {
-     "location": "Ottawa",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Ottawa"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
-   "isListed": true
-  },
-  {
    "id": "cb981ecd-a161-482c-8d8e-5f19bb6e7fdd",
    "title": "Member of Technical Staff, Security",
    "department": "Security",
@@ -1382,8 +1167,8 @@
    "title": "Staff Software Engineer, Inference Infrastructure",
    "department": "Modeling",
    "team": "Serving Inference",
-   "workplaceType": "Hybrid",
-   "location": "San Francisco",
+   "workplaceType": "Remote",
+   "location": "United States",
    "address": {
     "postalAddress": {
      "addressRegion": "California",
@@ -1393,12 +1178,40 @@
    },
    "secondaryLocations": [
     {
+     "location": "San Francisco",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    },
+    {
      "location": "New York",
      "address": {
       "postalAddress": {
        "addressRegion": "New York",
        "addressCountry": "United States",
        "addressLocality": "New York"
+      }
+     }
+    },
+    {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
       }
      }
     },
@@ -1527,7 +1340,7 @@
    "title": "Forward Deployed Engineer, Agentic Platform (Korea)",
    "department": "Engineering & Infra",
    "team": "Engineering",
-   "workplaceType": "Remote",
+   "workplaceType": "Hybrid",
    "location": "Korea",
    "address": {
     "postalAddress": {
@@ -1544,12 +1357,10 @@
    "title": "Revenue Enablement Manager - APAC",
    "department": "Revenue",
    "team": "Revenue",
-   "workplaceType": "Remote",
-   "location": "Japan",
+   "workplaceType": null,
+   "location": "APAC",
    "address": {
-    "postalAddress": {
-     "addressCountry": "Japan"
-    }
+    "postalAddress": {}
    },
    "secondaryLocations": [
     {
@@ -1568,12 +1379,6 @@
        "addressCountry": "South Korea",
        "addressLocality": "Seoul"
       }
-     }
-    },
-    {
-     "location": "APAC",
-     "address": {
-      "postalAddress": {}
      }
     },
     {
@@ -1734,17 +1539,25 @@
    "department": "Marketing",
    "team": "Marketing",
    "workplaceType": "Remote",
-   "location": "Toronto",
+   "location": "Canada",
    "address": {
     "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
+     "addressCountry": "Canada"
     }
    },
    "secondaryLocations": [
     {
      "location": "San Francisco",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "United States",
      "address": {
       "postalAddress": {
        "addressRegion": "California",
@@ -1760,6 +1573,36 @@
        "addressRegion": "New York",
        "addressCountry": "United States",
        "addressLocality": "New York"
+      }
+     }
+    },
+    {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
+      }
+     }
+    },
+    {
+     "location": "Toronto",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Toronto"
+      }
+     }
+    },
+    {
+     "location": "Montreal",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Quebec ",
+       "addressCountry": "Canada",
+       "addressLocality": "Montreal"
       }
      }
     }
@@ -1840,7 +1683,7 @@
    "title": "Staff Software Engineer, Agentic Analytics",
    "department": "Data & Analytics ",
    "team": "Data Analytics & Insights ",
-   "workplaceType": "Hybrid",
+   "workplaceType": "Remote",
    "location": "United States",
    "address": {
     "postalAddress": {
@@ -1996,33 +1839,6 @@
    "isListed": true
   },
   {
-   "id": "52a2b83b-7537-4e88-af7b-e4e9630a96e0",
-   "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
-   "department": "Engineering & Infra",
-   "team": "Infrastructure",
-   "workplaceType": "Hybrid",
-   "location": "Ottawa",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Ottawa"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
-   "isListed": true
-  },
-  {
    "id": "36d1f52f-8270-4652-adf5-5303a0ff341b",
    "title": "Machine Learning Intern/Co-op  (Winter 2027)",
    "department": "Internships",
@@ -2071,12 +1887,12 @@
    "department": "Engineering & Infra",
    "team": "Infrastructure",
    "workplaceType": "Remote",
-   "location": "New York",
+   "location": "United States",
    "address": {
     "postalAddress": {
-     "addressRegion": "New York",
+     "addressRegion": "California",
      "addressCountry": "United States",
-     "addressLocality": "New York"
+     "addressLocality": "San Francisco"
     }
    },
    "secondaryLocations": [
@@ -2099,12 +1915,22 @@
      }
     },
     {
-     "location": "United States",
+     "location": "New York",
      "address": {
       "postalAddress": {
-       "addressRegion": "California",
+       "addressRegion": "New York",
        "addressCountry": "United States",
-       "addressLocality": "San Francisco"
+       "addressLocality": "New York"
+      }
+     }
+    },
+    {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
       }
      }
     },
@@ -2435,27 +2261,11 @@
    "isListed": true
   },
   {
-   "id": "74373c60-3ce9-48fd-ae8d-5235fa24c682",
-   "title": "Talent Coordinator",
-   "department": "People Operations",
-   "team": "Talent",
-   "workplaceType": "Remote",
-   "location": "Germany",
-   "address": {
-    "postalAddress": {
-     "addressCountry": "Germany"
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/74373c60-3ce9-48fd-ae8d-5235fa24c682",
-   "isListed": true
-  },
-  {
    "id": "582c4a60-14a2-49d5-b4d3-24c4ec50508d",
    "title": "Staff Technical Program Manager, Machine Learning",
    "department": "Product & Design",
    "team": "Engineering Program Management",
-   "workplaceType": "Remote",
+   "workplaceType": "Hybrid",
    "location": "London",
    "address": {
     "postalAddress": {
@@ -2464,7 +2274,35 @@
      "addressLocality": "London"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Europe",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "European Union"
+      }
+     }
+    },
+    {
+     "location": "Paris",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "France",
+       "addressLocality": "Paris"
+      }
+     }
+    },
+    {
+     "location": "Berlin",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Berlin",
+       "addressCountry": "Germany",
+       "addressLocality": "Berlin"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/582c4a60-14a2-49d5-b4d3-24c4ec50508d",
    "isListed": true
   },
@@ -2492,14 +2330,23 @@
    "department": "Revenue",
    "team": "Revenue",
    "workplaceType": "Remote",
-   "location": "Tokyo",
+   "location": "Japan",
    "address": {
     "postalAddress": {
-     "addressCountry": "Japan",
-     "addressLocality": "Tokyo"
+     "addressCountry": "Japan"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Tokyo",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Japan",
+       "addressLocality": "Tokyo"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/1a31d80f-0d8b-475a-a60a-b13393ba8687",
    "isListed": true
   },
@@ -2594,7 +2441,17 @@
      "addressLocality": "Singapore"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Korea",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "South Korea",
+       "addressLocality": "Seoul"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/fee0951d-8f8a-41ad-a7d5-4b0083bbe777",
    "isListed": true
   },
@@ -2604,14 +2461,23 @@
    "department": "Revenue",
    "team": "Revenue",
    "workplaceType": "Remote",
-   "location": "Tokyo",
+   "location": "Japan",
    "address": {
     "postalAddress": {
-     "addressCountry": "Japan",
-     "addressLocality": "Tokyo"
+     "addressCountry": "Japan"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Tokyo",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Japan",
+       "addressLocality": "Tokyo"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/85e808ab-ee45-4944-bedc-832bf933d0b6",
    "isListed": true
   },
@@ -2968,55 +2834,6 @@
    "isListed": true
   },
   {
-   "id": "53c89232-1de7-42b5-ab9d-b5290451c7e8",
-   "title": "Financial Analyst, G&A",
-   "department": "Business Operations",
-   "team": "Finance",
-   "workplaceType": "Remote",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "United States",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/53c89232-1de7-42b5-ab9d-b5290451c7e8",
-   "isListed": true
-  },
-  {
    "id": "dc881634-ca66-46e5-90ff-43ad83080de2",
    "title": "Adoption Specialist - Infrastructure & Agentic ",
    "department": "Revenue",
@@ -3096,91 +2913,6 @@
    "isListed": true
   },
   {
-   "id": "334b2a07-0c6a-4764-b4a8-c8bf68513cde",
-   "title": "Head of Sales, Defense & Intelligence",
-   "department": "Revenue",
-   "team": "Revenue",
-   "workplaceType": "Remote",
-   "location": "Toronto",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "London",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "London",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "London"
-      }
-     }
-    },
-    {
-     "location": "Berlin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Berlin",
-       "addressCountry": "Germany",
-       "addressLocality": "Berlin"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/334b2a07-0c6a-4764-b4a8-c8bf68513cde",
-   "isListed": true
-  },
-  {
-   "id": "8ac3ed85-e315-443b-bc13-e7a0b900b922",
-   "title": "Global Public Policy Manager, Compute, Infrastructure & Sovereign AI",
-   "department": "Business Operations",
-   "team": "Business Operations",
-   "workplaceType": "Remote",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/8ac3ed85-e315-443b-bc13-e7a0b900b922",
-   "isListed": true
-  },
-  {
-   "id": "14a286d9-e415-4198-8d3b-8e0a7882a5b6",
-   "title": "Senior Director, Solutions Architecture, APAC",
-   "department": "Revenue",
-   "team": "Solutions Architecture",
-   "workplaceType": "Remote",
-   "location": "Singapore",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Singapore",
-     "addressCountry": "Singapore",
-     "addressLocality": "Singapore"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Korea",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "South Korea",
-       "addressLocality": "Seoul"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6",
-   "isListed": true
-  },
-  {
    "id": "fd92000d-241c-4cf6-86b1-2d9ab796bcbf",
    "title": "Senior Account Executive ",
    "department": "Revenue",
@@ -3203,19 +2935,27 @@
    "department": "Government & Public Policy",
    "team": "Government & Public Policy",
    "workplaceType": "Hybrid",
-   "location": "Dubai",
+   "location": "United Arab Emirates",
    "address": {
     "postalAddress": {
-     "addressCountry": "United Arab Emirates",
-     "addressLocality": "Dubai"
+     "addressCountry": "United Arab Emirates"
     }
    },
    "secondaryLocations": [
     {
-     "location": "United Arab Emirates",
+     "location": "Dubai",
      "address": {
       "postalAddress": {
-       "addressCountry": "United Arab Emirates"
+       "addressCountry": "United Arab Emirates",
+       "addressLocality": "Dubai"
+      }
+     }
+    },
+    {
+     "location": "Saudi Arabia",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Saudi Arabia"
       }
      }
     },
@@ -3234,22 +2974,30 @@
    "isListed": true
   },
   {
-   "id": "e2489771-1c24-4ca2-ab5b-03fc961b18b7",
-   "title": "Senior Account Executive - Montreal/Atlantic Canada",
-   "department": "Revenue",
-   "team": "Revenue",
+   "id": "bad49011-f77b-4aa7-860f-0a988a86b55f",
+   "title": "Manager of Technical Writing",
+   "department": "Product & Design",
+   "team": "Product & Design",
    "workplaceType": "Remote",
-   "location": "Halifax",
+   "location": "Canada",
    "address": {
     "postalAddress": {
-     "postalCode": "B3J 3X8",
-     "addressRegion": "Nova Scotia",
-     "addressCountry": "Canada",
-     "addressLocality": "Halifax"
+     "addressCountry": "Canada"
     }
    },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/e2489771-1c24-4ca2-ab5b-03fc961b18b7",
+   "secondaryLocations": [
+    {
+     "location": "United States",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f",
    "isListed": true
   },
   {
@@ -3275,7 +3023,7 @@
    "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
    "department": "Engineering & Infra",
    "team": "Engineering",
-   "workplaceType": "Remote",
+   "workplaceType": "Hybrid",
    "location": "United Kingdom",
    "address": {
     "postalAddress": {
@@ -3283,14 +3031,6 @@
     }
    },
    "secondaryLocations": [
-    {
-     "location": "Europe",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "European Union"
-      }
-     }
-    },
     {
      "location": "London",
      "address": {
@@ -3369,53 +3109,6 @@
    },
    "secondaryLocations": [],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/c21c76f0-4a2f-4666-a256-01f454d1d479",
-   "isListed": true
-  },
-  {
-   "id": "c12e3636-ed16-47e7-ba1f-82860f88d340",
-   "title": "Senior Full-Stack Engineer, North Admin",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Remote",
-   "location": "Toronto",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    },
-    {
-     "location": "London",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "London",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "London"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/c12e3636-ed16-47e7-ba1f-82860f88d340",
    "isListed": true
   },
   {
@@ -3533,43 +3226,6 @@
    "isListed": true
   },
   {
-   "id": "0342fd5f-3760-4dcb-b026-333c7b63fc8d",
-   "title": "Head of Corporate Development",
-   "department": "Business Operations",
-   "team": "Finance",
-   "workplaceType": "Remote",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    },
-    {
-     "location": "London",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "London",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "London"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/0342fd5f-3760-4dcb-b026-333c7b63fc8d",
-   "isListed": true
-  },
-  {
    "id": "f74933db-e97f-41c9-97ab-daa57880a12b",
    "title": "Partner Development Manager - Berlin",
    "department": "Revenue",
@@ -3593,10 +3249,12 @@
    "department": "Marketing",
    "team": "PR & Communications",
    "workplaceType": "Hybrid",
-   "location": "Germany",
+   "location": "Berlin",
    "address": {
     "postalAddress": {
-     "addressCountry": "Germany"
+     "addressRegion": "Berlin",
+     "addressCountry": "Germany",
+     "addressLocality": "Berlin"
     }
    },
    "secondaryLocations": [],
@@ -3678,33 +3336,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/baa0f719-86bf-4378-83c9-c8c8609357f0",
-   "isListed": true
-  },
-  {
-   "id": "1b909aeb-1221-476f-88fe-8300a2065975",
-   "title": "Software Engineer, Security Agents",
-   "department": "Security",
-   "team": "Product Security",
-   "workplaceType": "Hybrid",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/1b909aeb-1221-476f-88fe-8300a2065975",
    "isListed": true
   },
   {
@@ -3897,45 +3528,6 @@
    "isListed": true
   },
   {
-   "id": "e645a8bc-73de-47e6-9600-3f418e6f5c8b",
-   "title": "Executive Producer, Executive Communications",
-   "department": "Marketing",
-   "team": "PR & Communications",
-   "workplaceType": "Remote",
-   "location": "San Francisco",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/e645a8bc-73de-47e6-9600-3f418e6f5c8b",
-   "isListed": true
-  },
-  {
    "id": "ab45a550-14a2-4a74-abfb-83688d4508c1",
    "title": "Technical Program Manager, AI Delivery (Dammam)",
    "department": "Product & Design",
@@ -4118,81 +3710,6 @@
    "department": "Marketing",
    "team": "PR & Communications",
    "workplaceType": "Remote",
-   "location": "San Francisco",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "London",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "London",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "London"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Berlin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Berlin",
-       "addressCountry": "Germany",
-       "addressLocality": "Berlin"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/1c011283-34f3-4461-bb65-455d65a3ec84",
-   "isListed": true
-  },
-  {
-   "id": "bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-   "title": "Senior Account Executive ",
-   "department": "Revenue",
-   "team": "Revenue",
-   "workplaceType": "Remote",
-   "location": "United Kingdom",
-   "address": {
-    "postalAddress": {
-     "addressCountry": "United Kingdom"
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-   "isListed": true
-  },
-  {
-   "id": "75765a04-82cb-4d17-ac53-09b156656a7d",
-   "title": "Design Engineer ",
-   "department": "Product & Design",
-   "team": "Design",
-   "workplaceType": "Remote",
    "location": "United States",
    "address": {
     "postalAddress": {
@@ -4231,6 +3748,16 @@
      }
     },
     {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
+      }
+     }
+    },
+    {
      "location": "Toronto",
      "address": {
       "postalAddress": {
@@ -4239,16 +3766,26 @@
        "addressLocality": "Toronto"
       }
      }
+    },
+    {
+     "location": "Montreal",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Quebec ",
+       "addressCountry": "Canada",
+       "addressLocality": "Montreal"
+      }
+     }
     }
    ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/75765a04-82cb-4d17-ac53-09b156656a7d",
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/1c011283-34f3-4461-bb65-455d65a3ec84",
    "isListed": true
   },
   {
-   "id": "58c1bb1d-2a19-42af-84e2-e6d276591ef6",
-   "title": "Content Strategist",
-   "department": "Marketing",
-   "team": "Marketing",
+   "id": "e0c52579-05a3-4a54-b960-258cf67eb81e",
+   "title": "Payroll Analyst",
+   "department": "Business Operations",
+   "team": "Finance",
    "workplaceType": "Remote",
    "location": "United States",
    "address": {
@@ -4260,45 +3797,41 @@
    },
    "secondaryLocations": [
     {
-     "location": "Seattle",
+     "location": "Canada",
      "address": {
       "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "United States",
-       "addressLocality": "Seattle"
+       "addressCountry": "Canada"
       }
      }
     },
     {
-     "location": "New York",
+     "location": "London",
      "address": {
       "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "California",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
+       "addressRegion": "London",
+       "addressCountry": "United Kingdom",
+       "addressLocality": "London"
       }
      }
     }
    ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e",
+   "isListed": true
+  },
+  {
+   "id": "bdcdc6d1-2379-40fe-bfb6-d61768043b37",
+   "title": "Senior Account Executive ",
+   "department": "Revenue",
+   "team": "Revenue",
+   "workplaceType": "Remote",
+   "location": "United Kingdom",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United Kingdom"
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
    "isListed": true
   },
   {
@@ -4326,63 +3859,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/eef82766-7e31-430f-a102-bc33a5022597",
-   "isListed": true
-  },
-  {
-   "id": "36135ef8-0064-4445-88aa-6ab31ac03a33",
-   "title": "Content Editor",
-   "department": "Marketing",
-   "team": "Marketing",
-   "workplaceType": "Remote",
-   "location": "United States",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "California",
-     "addressCountry": "United States",
-     "addressLocality": "San Francisco"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Seattle",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "United States",
-       "addressLocality": "Seattle"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "California",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/36135ef8-0064-4445-88aa-6ab31ac03a33",
    "isListed": true
   },
   {
@@ -4460,45 +3936,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/14aef6d9-763e-4f56-a498-206fb31dd0c6",
-   "isListed": true
-  },
-  {
-   "id": "7e0e08ed-4b12-4aaa-8dda-ad6292992061",
-   "title": "Senior Full-Stack Engineer, Cohere Dashboard",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Remote",
-   "location": "Toronto",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Ottawa",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Ottawa"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/7e0e08ed-4b12-4aaa-8dda-ad6292992061",
    "isListed": true
   },
   {
@@ -4616,13 +4053,13 @@
    "title": "Senior Staff Data Engineer",
    "department": "Data & Analytics ",
    "team": "Data Analytics & Insights ",
-   "workplaceType": "Hybrid",
-   "location": "Toronto",
+   "workplaceType": "Remote",
+   "location": "United States",
    "address": {
     "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
     }
    },
    "secondaryLocations": [
@@ -4645,16 +4082,6 @@
      }
     },
     {
-     "location": "United States",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "United States",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
      "location": "New York",
      "address": {
       "postalAddress": {
@@ -4671,6 +4098,16 @@
        "addressRegion": "Ontario",
        "addressCountry": "Canada",
        "addressLocality": "Ottawa"
+      }
+     }
+    },
+    {
+     "location": "Toronto",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Toronto"
       }
      }
     },
@@ -4707,58 +4144,28 @@
    "isListed": true
   },
   {
-   "id": "dca93d1a-9ab8-442b-aa76-950595e8b9c3",
-   "title": "Engineering Manager, Cohere APIs and DevEx",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Hybrid",
-   "location": "Toronto",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Ottawa",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Ottawa"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3",
-   "isListed": true
-  },
-  {
    "id": "ada41b39-21a9-467c-a22c-9e907524af40",
    "title": "Manager, Government Affairs & Public Policy - Japan",
    "department": "Government & Public Policy",
    "team": "Government & Public Policy",
    "workplaceType": "Hybrid",
-   "location": "Tokyo",
+   "location": "Japan",
    "address": {
     "postalAddress": {
-     "addressCountry": "Japan",
-     "addressLocality": "Tokyo"
+     "addressCountry": "Japan"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Tokyo",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Japan",
+       "addressLocality": "Tokyo"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/ada41b39-21a9-467c-a22c-9e907524af40",
    "isListed": true
   },
@@ -4853,7 +4260,16 @@
      "addressLocality": "San Francisco"
     }
    },
-   "secondaryLocations": [],
+   "secondaryLocations": [
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    }
+   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09",
    "isListed": true
   },
@@ -4902,7 +4318,7 @@
   },
   {
    "id": "735f26a3-9456-49e2-8f84-23804534cfe4",
-   "title": "Software Engineer, GPU Infrastructure",
+   "title": "Software Engineer, GPU Infrastructure ",
    "department": "Engineering & Infra",
    "team": "Engineering & Infra",
    "workplaceType": "Remote",
@@ -5087,65 +4503,6 @@
    "isListed": true
   },
   {
-   "id": "5831a16f-745b-4d49-bc7a-a371b4686ab4",
-   "title": "Senior/Staff Software Engineer, Developer Experience",
-   "department": "Engineering & Infra",
-   "team": "Engineering",
-   "workplaceType": "Hybrid",
-   "location": "London",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "London",
-     "addressCountry": "United Kingdom",
-     "addressLocality": "London"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "United States",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "Ottawa",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Ottawa"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    },
-    {
-     "location": "Montreal",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Quebec ",
-       "addressCountry": "Canada",
-       "addressLocality": "Montreal"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4",
-   "isListed": true
-  },
-  {
    "id": "3898333d-fcbe-4d3f-afad-8be721b08319",
    "title": "Senior Manager, GTM Strategic Finance",
    "department": "Business Operations",
@@ -5175,35 +4532,35 @@
    "isListed": true
   },
   {
-   "id": "6d2d5e2e-46bd-4da5-9e03-573578424976",
-   "title": "Data Partnerships Coordinator (1-year contract)",
-   "department": "Data & Analytics ",
-   "team": "Data Partnerships",
+   "id": "d164d567-58d9-42fc-9e14-68d1dd2cb5a7",
+   "title": "Enterprise B2B Communications Manager",
+   "department": "Marketing",
+   "team": "PR & Communications",
    "workplaceType": "Remote",
-   "location": "Toronto",
+   "location": "United States",
    "address": {
     "postalAddress": {
-     "addressRegion": "Ontario",
-     "addressCountry": "Canada",
-     "addressLocality": "Toronto"
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
     }
    },
    "secondaryLocations": [
     {
-     "location": "Canada",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Canada"
-      }
-     }
-    },
-    {
-     "location": "United States",
+     "location": "San Francisco",
      "address": {
       "postalAddress": {
        "addressRegion": "California",
        "addressCountry": "United States",
        "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
       }
      }
     },
@@ -5228,6 +4585,16 @@
      }
     },
     {
+     "location": "Toronto",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Toronto"
+      }
+     }
+    },
+    {
      "location": "Montreal",
      "address": {
       "postalAddress": {
@@ -5238,61 +4605,12 @@
      }
     }
    ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/6d2d5e2e-46bd-4da5-9e03-573578424976",
-   "isListed": true
-  },
-  {
-   "id": "d164d567-58d9-42fc-9e14-68d1dd2cb5a7",
-   "title": "Enterprise B2B Communications Manager",
-   "department": "Marketing",
-   "team": "PR & Communications",
-   "workplaceType": "Remote",
-   "location": "New York",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "New York",
-     "addressCountry": "United States",
-     "addressLocality": "New York"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "United States",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "Washington, DC",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington, DC",
-       "addressCountry": "United States",
-       "addressLocality": "Washington, DC"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    }
-   ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/d164d567-58d9-42fc-9e14-68d1dd2cb5a7",
    "isListed": true
   },
   {
    "id": "5a61f4d2-5a52-4c98-a8a9-71fbfd67e485",
-   "title": "Tech Compensation Business Partner",
+   "title": "Lead Tech Compensation Business Partner",
    "department": "People Operations",
    "team": "HR",
    "workplaceType": "Remote",
@@ -5348,12 +4666,12 @@
    "isListed": true
   },
   {
-   "id": "2dc422bb-6759-4867-afb6-dc074af9ae58",
-   "title": "Senior Accountant",
-   "department": "Business Operations",
-   "team": "Finance",
+   "id": "c4192057-43fa-45c9-a40e-6f29131bf11d",
+   "title": "Staff Software Engineer, Data Infrastructure",
+   "department": "Engineering & Infra",
+   "team": "Infrastructure",
    "workplaceType": "Remote",
-   "location": "San Francisco",
+   "location": "United States",
    "address": {
     "postalAddress": {
      "addressRegion": "California",
@@ -5363,32 +4681,20 @@
    },
    "secondaryLocations": [
     {
-     "location": "Austin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Texas",
-       "addressCountry": "United States",
-       "addressLocality": "Austin"
-      }
-     }
-    },
-    {
-     "location": "Seattle",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "United States",
-       "addressLocality": "Seattle"
-      }
-     }
-    },
-    {
-     "location": "United States",
+     "location": "San Francisco",
      "address": {
       "postalAddress": {
        "addressRegion": "California",
        "addressCountry": "United States",
        "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
       }
      }
     },
@@ -5403,6 +4709,16 @@
      }
     },
     {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
+      }
+     }
+    },
+    {
      "location": "Toronto",
      "address": {
       "postalAddress": {
@@ -5411,26 +4727,18 @@
        "addressLocality": "Toronto"
       }
      }
+    },
+    {
+     "location": "Montreal",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Quebec ",
+       "addressCountry": "Canada",
+       "addressLocality": "Montreal"
+      }
+     }
     }
    ],
-   "jobUrl": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
-   "isListed": true
-  },
-  {
-   "id": "c4192057-43fa-45c9-a40e-6f29131bf11d",
-   "title": "Staff Software Engineer, Data Infrastructure",
-   "department": "Engineering & Infra",
-   "team": "Infrastructure",
-   "workplaceType": null,
-   "location": "New York",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "New York",
-     "addressCountry": "United States",
-     "addressLocality": "New York"
-    }
-   },
-   "secondaryLocations": [],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d",
    "isListed": true
   },
@@ -5485,7 +4793,7 @@
   },
   {
    "id": "0067eb76-92af-497e-a5f8-7521716552f9",
-   "title": "Talent Partner, Tech",
+   "title": "Talent Partner, Modeling",
    "department": "People Operations",
    "team": "Talent",
    "workplaceType": "Remote",
@@ -5550,8 +4858,35 @@
    "isListed": true
   },
   {
+   "id": "03cd844a-ab8d-42f0-b1f6-4b933ee7859e",
+   "title": "Accounts Payable Manager",
+   "department": "Business Operations",
+   "team": "Finance",
+   "workplaceType": "Remote",
+   "location": "United States",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/03cd844a-ab8d-42f0-b1f6-4b933ee7859e",
+   "isListed": true
+  },
+  {
    "id": "33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7",
-   "title": "Senior Global Benefits Specialist",
+   "title": "Global Benefits Manager",
    "department": "People Operations",
    "team": "HR",
    "workplaceType": "Remote",
@@ -5597,36 +4932,294 @@
    ],
    "jobUrl": "https://jobs.ashbyhq.com/cohere/33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7",
    "isListed": true
+  },
+  {
+   "id": "82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+   "title": "Account Executive Korea",
+   "department": "Revenue",
+   "team": "Revenue",
+   "workplaceType": "Remote",
+   "location": "Korea",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "South Korea",
+     "addressLocality": "Seoul"
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+   "isListed": true
+  },
+  {
+   "id": "f161c820-ad71-4be5-adff-2c51126e96d1",
+   "title": "Talent Partner, GTM",
+   "department": "People Operations",
+   "team": "Talent",
+   "workplaceType": "Remote",
+   "location": "New York",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "New York",
+     "addressCountry": "United States",
+     "addressLocality": "New York"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "San Francisco",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "Seattle",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Washington",
+       "addressCountry": "United States",
+       "addressLocality": "Seattle"
+      }
+     }
+    },
+    {
+     "location": "Toronto",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Toronto"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/f161c820-ad71-4be5-adff-2c51126e96d1",
+   "isListed": true
+  },
+  {
+   "id": "6feace09-9785-4f66-92e7-a310dd513cb0",
+   "title": "AI Engineer - Cybersecurity",
+   "department": "Modeling",
+   "team": "Sovereign AI ",
+   "workplaceType": null,
+   "location": "Prague",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "Prague",
+     "addressCountry": "Czech Republic",
+     "addressLocality": "Prague"
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0",
+   "isListed": true
+  },
+  {
+   "id": "5e266221-fe38-47c8-a239-ba173774143a",
+   "title": "Customer Success Manager (Banking)",
+   "department": "Revenue",
+   "team": "Customer Success",
+   "workplaceType": "Remote",
+   "location": "Toronto",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "Ontario",
+     "addressCountry": "Canada",
+     "addressLocality": "Toronto"
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/5e266221-fe38-47c8-a239-ba173774143a",
+   "isListed": true
+  },
+  {
+   "id": "d24de9b2-35b6-456a-843e-a9e01d2facf2",
+   "title": "Technical Program Manager, Model Delivery",
+   "department": "Product & Design",
+   "team": "Engineering Program Management",
+   "workplaceType": "Remote",
+   "location": "Toronto",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "Ontario",
+     "addressCountry": "Canada",
+     "addressLocality": "Toronto"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "San Francisco",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    },
+    {
+     "location": "United States",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "United States",
+       "addressLocality": "San Francisco"
+      }
+     }
+    },
+    {
+     "location": "New York",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "New York",
+       "addressCountry": "United States",
+       "addressLocality": "New York"
+      }
+     }
+    },
+    {
+     "location": "Ottawa",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Ontario",
+       "addressCountry": "Canada",
+       "addressLocality": "Ottawa"
+      }
+     }
+    },
+    {
+     "location": "Montreal",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Quebec ",
+       "addressCountry": "Canada",
+       "addressLocality": "Montreal"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
+   "isListed": true
+  },
+  {
+   "id": "1f084b11-4176-487b-ad1a-6c9e5c258f3f",
+   "title": "Government Affairs Lead – Germany (Berlin‑Based)",
+   "department": "Government & Public Policy",
+   "team": "Government & Public Policy",
+   "workplaceType": "Hybrid",
+   "location": "Berlin",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "Berlin",
+     "addressCountry": "Germany",
+     "addressLocality": "Berlin"
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f",
+   "isListed": true
+  },
+  {
+   "id": "93897f8b-af7f-4814-ad72-1e3fb6751e14",
+   "title": "Talent Partner, G&A",
+   "department": "People Operations",
+   "team": "Talent",
+   "workplaceType": "Remote",
+   "location": "United States",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14",
+   "isListed": true
+  },
+  {
+   "id": "cf424011-c37e-4477-b19c-65dcfb416054",
+   "title": "Senior Analyst, Product & Technology ",
+   "department": "Business Operations",
+   "team": "Finance",
+   "workplaceType": "Remote",
+   "location": "United States",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "Canada",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Canada"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054",
+   "isListed": true
   }
  ],
  "diff": {
   "new_ids": [
-   "33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7",
-   "bb10d507-b8ca-4c48-a137-333b710b6908"
+   "03cd844a-ab8d-42f0-b1f6-4b933ee7859e",
+   "1f084b11-4176-487b-ad1a-6c9e5c258f3f",
+   "5e266221-fe38-47c8-a239-ba173774143a",
+   "6feace09-9785-4f66-92e7-a310dd513cb0",
+   "82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+   "93897f8b-af7f-4814-ad72-1e3fb6751e14",
+   "bad49011-f77b-4aa7-860f-0a988a86b55f",
+   "cf424011-c37e-4477-b19c-65dcfb416054",
+   "d24de9b2-35b6-456a-843e-a9e01d2facf2",
+   "e0c52579-05a3-4a54-b960-258cf67eb81e",
+   "f161c820-ad71-4be5-adff-2c51126e96d1"
   ],
   "removed_jobs": [
    {
-    "id": "5dcad8a9-5daf-4e28-b315-ee91b5f98512",
-    "title": "Senior Product Designer",
-    "department": "Product & Design",
-    "team": "Design",
+    "id": "0342fd5f-3760-4dcb-b026-333c7b63fc8d",
+    "title": "Head of Corporate Development",
+    "department": "Business Operations",
+    "team": "Finance",
     "workplaceType": "Remote",
-    "location": "Toronto",
+    "location": "United States",
     "address": {
      "postalAddress": {
-      "addressRegion": "Ontario",
-      "addressCountry": "Canada",
-      "addressLocality": "Toronto"
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
      }
     },
     "secondaryLocations": [
      {
-      "location": "San Francisco",
+      "location": "Canada",
       "address": {
        "postalAddress": {
-        "addressRegion": "California",
-        "addressCountry": "United States",
-        "addressLocality": "San Francisco"
+        "addressCountry": "Canada"
        }
       }
      },
@@ -5639,6 +5232,110 @@
         "addressLocality": "London"
        }
       }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/0342fd5f-3760-4dcb-b026-333c7b63fc8d",
+    "isListed": true
+   },
+   {
+    "id": "14a286d9-e415-4198-8d3b-8e0a7882a5b6",
+    "title": "Senior Director, Solutions Architecture, APAC",
+    "department": "Revenue",
+    "team": "Solutions Architecture",
+    "workplaceType": "Remote",
+    "location": "Singapore",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Singapore",
+      "addressCountry": "Singapore",
+      "addressLocality": "Singapore"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Korea",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "South Korea",
+        "addressLocality": "Seoul"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6",
+    "isListed": true
+   },
+   {
+    "id": "1b909aeb-1221-476f-88fe-8300a2065975",
+    "title": "Software Engineer, Security Agents",
+    "department": "Security",
+    "team": "Product Security",
+    "workplaceType": "Hybrid",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/1b909aeb-1221-476f-88fe-8300a2065975",
+    "isListed": true
+   },
+   {
+    "id": "2dc422bb-6759-4867-afb6-dc074af9ae58",
+    "title": "Senior Accountant",
+    "department": "Business Operations",
+    "team": "Finance",
+    "workplaceType": "Remote",
+    "location": "San Francisco",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Austin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Texas",
+        "addressCountry": "United States",
+        "addressLocality": "Austin"
+       }
+      }
+     },
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "United States",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "United States",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "United States",
+        "addressLocality": "San Francisco"
+       }
+      }
      },
      {
       "location": "New York",
@@ -5649,23 +5346,156 @@
         "addressLocality": "New York"
        }
       }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
      }
     ],
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/5dcad8a9-5daf-4e28-b315-ee91b5f98512",
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
     "isListed": true
    },
    {
-    "id": "61703710-4379-42fd-a508-946f2a5fb6bc",
-    "title": "Member of Technical Staff, Data Analysis and Evaluation",
-    "department": "Modeling",
-    "team": "Post-Training",
+    "id": "334b2a07-0c6a-4764-b4a8-c8bf68513cde",
+    "title": "Head of Sales, Defense & Intelligence",
+    "department": "Revenue",
+    "team": "Revenue",
     "workplaceType": "Remote",
-    "location": "London",
+    "location": "Toronto",
     "address": {
      "postalAddress": {
-      "addressRegion": "London",
-      "addressCountry": "United Kingdom",
-      "addressLocality": "London"
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "London",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "London",
+        "addressCountry": "United Kingdom",
+        "addressLocality": "London"
+       }
+      }
+     },
+     {
+      "location": "Berlin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Berlin",
+        "addressCountry": "Germany",
+        "addressLocality": "Berlin"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/334b2a07-0c6a-4764-b4a8-c8bf68513cde",
+    "isListed": true
+   },
+   {
+    "id": "36135ef8-0064-4445-88aa-6ab31ac03a33",
+    "title": "Content Editor",
+    "department": "Marketing",
+    "team": "Marketing",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "United States",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "California",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/36135ef8-0064-4445-88aa-6ab31ac03a33",
+    "isListed": true
+   },
+   {
+    "id": "52a2b83b-7537-4e88-af7b-e4e9630a96e0",
+    "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+    "department": "Engineering & Infra",
+    "team": "Infrastructure",
+    "workplaceType": "Hybrid",
+    "location": "Ottawa",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Ottawa"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
+    "isListed": true
+   },
+   {
+    "id": "53c89232-1de7-42b5-ab9d-b5290451c7e8",
+    "title": "Financial Analyst, G&A",
+    "department": "Business Operations",
+    "team": "Finance",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
      }
     },
     "secondaryLocations": [
@@ -5690,11 +5520,51 @@
       }
      },
      {
-      "location": "Paris",
+      "location": "Toronto",
       "address": {
        "postalAddress": {
-        "addressCountry": "France",
-        "addressLocality": "Paris"
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/53c89232-1de7-42b5-ab9d-b5290451c7e8",
+    "isListed": true
+   },
+   {
+    "id": "5831a16f-745b-4d49-bc7a-a371b4686ab4",
+    "title": "Senior/Staff Software Engineer, Developer Experience",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Hybrid",
+    "location": "London",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "London",
+      "addressCountry": "United Kingdom",
+      "addressLocality": "London"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
        }
       }
      },
@@ -5719,14 +5589,582 @@
       }
      }
     ],
-    "jobUrl": "https://jobs.ashbyhq.com/cohere/61703710-4379-42fd-a508-946f2a5fb6bc",
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4",
+    "isListed": true
+   },
+   {
+    "id": "58c1bb1d-2a19-42af-84e2-e6d276591ef6",
+    "title": "Content Strategist",
+    "department": "Marketing",
+    "team": "Marketing",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "United States",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "California",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
+    "isListed": true
+   },
+   {
+    "id": "6d2d5e2e-46bd-4da5-9e03-573578424976",
+    "title": "Data Partnerships Coordinator (1-year contract)",
+    "department": "Data & Analytics ",
+    "team": "Data Partnerships",
+    "workplaceType": "Remote",
+    "location": "Toronto",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     },
+     {
+      "location": "United States",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "United States",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/6d2d5e2e-46bd-4da5-9e03-573578424976",
+    "isListed": true
+   },
+   {
+    "id": "7133d205-5421-4336-a8e2-6037b5f55073",
+    "title": "Senior Full-Stack Engineer, Annotation Platform ",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Remote",
+    "location": "Toronto",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     },
+     {
+      "location": "United States",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "United States",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Vancouver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "British Columbia",
+        "addressCountry": "Canada",
+        "addressLocality": "Vancouver"
+       }
+      }
+     },
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/7133d205-5421-4336-a8e2-6037b5f55073",
+    "isListed": true
+   },
+   {
+    "id": "74373c60-3ce9-48fd-ae8d-5235fa24c682",
+    "title": "Talent Coordinator",
+    "department": "People Operations",
+    "team": "Talent",
+    "workplaceType": "Remote",
+    "location": "Germany",
+    "address": {
+     "postalAddress": {
+      "addressCountry": "Germany"
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/74373c60-3ce9-48fd-ae8d-5235fa24c682",
+    "isListed": true
+   },
+   {
+    "id": "75765a04-82cb-4d17-ac53-09b156656a7d",
+    "title": "Design Engineer ",
+    "department": "Product & Design",
+    "team": "Design",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "San Francisco",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "United States",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/75765a04-82cb-4d17-ac53-09b156656a7d",
+    "isListed": true
+   },
+   {
+    "id": "7e0e08ed-4b12-4aaa-8dda-ad6292992061",
+    "title": "Senior Full-Stack Engineer, Cohere Dashboard",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Remote",
+    "location": "Toronto",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/7e0e08ed-4b12-4aaa-8dda-ad6292992061",
+    "isListed": true
+   },
+   {
+    "id": "8ac3ed85-e315-443b-bc13-e7a0b900b922",
+    "title": "Global Public Policy Manager, Compute, Infrastructure & Sovereign AI",
+    "department": "Business Operations",
+    "team": "Business Operations",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/8ac3ed85-e315-443b-bc13-e7a0b900b922",
+    "isListed": true
+   },
+   {
+    "id": "b0bcef37-1d20-414f-aade-c54942d63df9",
+    "title": "Forward Deployed Engineer, Agentic Platform",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Remote",
+    "location": "United States",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "New Jersey",
+      "address": {
+       "postalAddress": {}
+      }
+     },
+     {
+      "location": "Boston",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Massachusetts",
+        "addressCountry": "United States",
+        "addressLocality": "Boston"
+       }
+      }
+     },
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Washington, DC",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington, DC",
+        "addressCountry": "United States",
+        "addressLocality": "Washington, DC"
+       }
+      }
+     },
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
+    "isListed": true
+   },
+   {
+    "id": "c12e3636-ed16-47e7-ba1f-82860f88d340",
+    "title": "Senior Full-Stack Engineer, North Admin",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Remote",
+    "location": "Toronto",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Canada",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Canada"
+       }
+      }
+     },
+     {
+      "location": "London",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "London",
+        "addressCountry": "United Kingdom",
+        "addressLocality": "London"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/c12e3636-ed16-47e7-ba1f-82860f88d340",
+    "isListed": true
+   },
+   {
+    "id": "dca93d1a-9ab8-442b-aa76-950595e8b9c3",
+    "title": "Engineering Manager, Cohere APIs and DevEx",
+    "department": "Engineering & Infra",
+    "team": "Engineering",
+    "workplaceType": "Hybrid",
+    "location": "Toronto",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "Ontario",
+      "addressCountry": "Canada",
+      "addressLocality": "Toronto"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Ottawa",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Ottawa"
+       }
+      }
+     },
+     {
+      "location": "Montreal",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Quebec ",
+        "addressCountry": "Canada",
+        "addressLocality": "Montreal"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3",
+    "isListed": true
+   },
+   {
+    "id": "e2489771-1c24-4ca2-ab5b-03fc961b18b7",
+    "title": "Senior Account Executive - Montreal/Atlantic Canada",
+    "department": "Revenue",
+    "team": "Revenue",
+    "workplaceType": "Remote",
+    "location": "Halifax",
+    "address": {
+     "postalAddress": {
+      "postalCode": "B3J 3X8",
+      "addressRegion": "Nova Scotia",
+      "addressCountry": "Canada",
+      "addressLocality": "Halifax"
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/e2489771-1c24-4ca2-ab5b-03fc961b18b7",
+    "isListed": true
+   },
+   {
+    "id": "e645a8bc-73de-47e6-9600-3f418e6f5c8b",
+    "title": "Executive Producer, Executive Communications",
+    "department": "Marketing",
+    "team": "PR & Communications",
+    "workplaceType": "Remote",
+    "location": "San Francisco",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "California",
+      "addressCountry": "United States",
+      "addressLocality": "San Francisco"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "United States",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/cohere/e645a8bc-73de-47e6-9600-3f418e6f5c8b",
     "isListed": true
    }
   ],
   "summary": {
-   "active": 123,
-   "new": 2,
-   "removed": 2
+   "active": 113,
+   "new": 11,
+   "removed": 21
   }
  }
 }
