@@ -45,11 +45,13 @@ def test_fetch_feed_from_file(tmp_path: Path):
 
 def test_fetch_feed_http(monkeypatch):
     mock_response = MagicMock()
+    mock_response.status = 200
     mock_response.read.return_value = json.dumps({"jobs": []}).encode("utf-8")
-    mock_response.__enter__.return_value = mock_response
+    mock_conn = MagicMock()
+    mock_conn.getresponse.return_value = mock_response
 
-    with patch("urllib.request.urlopen", return_value=mock_response):
-        data = fetch_feed("https://example.com/feed.json")
+    with patch("tools.client.HTTPSConnection", return_value=mock_conn):
+        data = fetch_feed("https://api.ashbyhq.com/posting-api/job-board/demo")
         assert data == {"jobs": []}
 
 

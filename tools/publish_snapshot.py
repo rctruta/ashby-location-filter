@@ -78,11 +78,12 @@ def publish_one(
     full_output.parent.mkdir(parents=True, exist_ok=True)
 
     previous_snapshot: dict[str, Any] | None = None
-    if full_output.exists():
-        try:
-            previous_snapshot = json.loads(full_output.read_text(encoding="utf-8"))
-        except Exception as e:
-            log.warning("Could not read previous snapshot at %s: %s", full_output, e)
+    try:
+        previous_snapshot = json.loads(full_output.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        log.warning("Could not read previous snapshot at %s: %s", full_output, e)
 
     diff = compute_diff(previous_snapshot, selection.postings)
 
@@ -110,17 +111,18 @@ def write_manifest(config: PublishConfig) -> None:
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
 
     preserved_test_entries: list[dict[str, Any]] = []
-    if manifest_path.exists():
-        try:
-            existing = json.loads(manifest_path.read_text(encoding="utf-8"))
-            configured_ids = {c.id for c in config.companies}
-            preserved_test_entries = [
-                entry
-                for entry in existing.get("companies", [])
-                if entry.get("test_only") is True and entry.get("id") not in configured_ids
-            ]
-        except Exception as e:
-            log.warning("Could not read existing manifest at %s: %s", manifest_path, e)
+    try:
+        existing = json.loads(manifest_path.read_text(encoding="utf-8"))
+        configured_ids = {c.id for c in config.companies}
+        preserved_test_entries = [
+            entry
+            for entry in existing.get("companies", [])
+            if entry.get("test_only") is True and entry.get("id") not in configured_ids
+        ]
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        log.warning("Could not read existing manifest at %s: %s", manifest_path, e)
 
     entries = []
     for c in config.companies:
