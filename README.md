@@ -137,14 +137,14 @@ This repository includes a zero-dependency **Model Context Protocol (MCP)** serv
 - `list_companies` — List tracked Ashby job boards available in local snapshots.
 - `search_jobs` — Search and filter jobs across tracked companies (or any live Ashby company slug) by canonical country, city, scope (`global`, `country`, `region`, `metro`), workplace type, department, or keyword.
 
-Add to your MCP client configuration (e.g. `claude_desktop_config.json` or `.cursor/mcp.json`):
+Install a pinned version from npm (see the live **npm** badge above), then register it in your MCP client configuration (e.g. `claude_desktop_config.json` or `.cursor/mcp.json`):
 
 ```json
 {
   "mcpServers": {
     "ashby-location-filter": {
       "command": "npx",
-      "args": ["-y", "github:rctruta/ashby-location-filter"]
+      "args": ["ashby-location-filter@<version>"]
     }
   }
 }
@@ -218,12 +218,11 @@ manifest_output: docs/data/manifest.json
 ---
 
 ## Repository Guardrails & Integrity
-This repository adheres to strict agent and human pair-programming contracts documented in `AGENTS.md`:
-- `pre-commit` and `pre-push` hooks enforce clean trees, conventional commits, secret detection (`gitleaks`), Ruff Bandit (`S`) SAST rules, and test suite passage.
-- CI enforces **Level 4 security posture** via [`ai-sec-gate`](https://github.com/rctruta/ai-sec-gate) (`uvx ai-sec-gate check . --prove --with-deps-audit --min-level 4`), SHA-pinned GitHub Actions, and `pip-audit` dependency checks.
-- Run gate proof suite: `sh .gates/tests/prove_gates.sh`.
-- Run pytest suite: `uv run pytest`.
-- Run Node.js normalizer & MCP test suite: `npm test`.
+This repository enforces automated checks documented in `AGENTS.md`:
+- `pre-commit` and `pre-push` hooks enforce clean trees, secret detection (`gitleaks`), Ruff Bandit (`S`) SAST rules, `ai-sec-gate`, and test suite passage.
+- CI enforces **Level 4 security posture** via [`ai-sec-gate`](https://github.com/rctruta/ai-sec-gate), CodeQL (`actions`, `python`, `javascript-typescript`), SHA-pinned GitHub Actions, and dependency audits.
+- Run Python tests: `uv run pytest`
+- Run Node.js normalizer & MCP tests: `npm test`
 
 ---
 
