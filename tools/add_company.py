@@ -5,12 +5,11 @@ tools/publish_snapshot.yaml, and publishes the snapshot.
 """
 import argparse
 from datetime import date
+from http.client import HTTPSConnection
 import json
 import logging
 import re
-import urllib.error
 import urllib.parse
-import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -39,25 +38,35 @@ def extract_slug(input_str: str) -> str:
     return cleaned.lower()
 
 
+ALLOWED_ASHBY_HOSTS = frozenset({"api.ashbyhq.com"})
+
+
 def validate_ashby_endpoint(api_url: str) -> tuple[bool, str, dict[str, Any] | None]:
     """Test if an Ashby posting endpoint is valid and returns listed jobs."""
-    if urllib.parse.urlparse(api_url).scheme != "https":
-        return False, "Refusing non-HTTPS endpoint URL.", None
+    parsed = urllib.parse.urlparse(api_url)
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme != "https" or host not in ALLOWED_ASHBY_HOSTS:
+        return False, "Refusing non-HTTPS or disallowed endpoint URL.", None
+    req_path = parsed.path or "/"
+    if parsed.query:
+        req_path = f"{req_path}?{parsed.query}"
+    conn = HTTPSConnection(host, port=parsed.port or 443, timeout=15)
     try:
-        # Scheme is strictly validated as https above.
-        req = urllib.request.Request(  # noqa: S310
-            api_url,
-            headers={"User-Agent": "ashby-location-filter/1.0"},
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:  # noqa: S310
-            data = json.loads(resp.read().decode("utf-8"))
-            if not isinstance(data, dict) or "jobs" not in data:
-                return False, "Response is not a valid Ashby job board payload (missing 'jobs' array).", None
-            return True, "Valid Ashby endpoint", data
-    except urllib.error.HTTPError as e:
-        return False, f"HTTP {e.code}: {e.reason}", None
+        conn.request("GET", req_path, headers={"User-Agent": "ashby-location-filter/1.0"})
+        resp = conn.getresponse()
+        raw = resp.read()
+        if resp.status >= 400:
+            return False, f"HTTP {resp.status}: {resp.reason}", None
+        if resp.status >= 300:
+            return False, f"Unexpected redirect HTTP {resp.status}", None
+        data = json.loads(raw.decode("utf-8"))
+        if not isinstance(data, dict) or "jobs" not in data:
+            return False, "Response is not a valid Ashby job board payload (missing 'jobs' array).", None
+        return True, "Valid Ashby endpoint", data
     except Exception as e:
         return False, f"Connection failed: {e}", None
+    finally:
+        conn.close()
 
 
 def add_company(identifier: str, display_name: str | None = None, dry_run: bool = False) -> bool:

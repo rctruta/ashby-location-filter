@@ -1,7 +1,6 @@
 """Tests for tools/add_company.py."""
 import json
 from unittest.mock import MagicMock, patch
-import urllib.error
 
 from tools.add_company import (
     add_company,
@@ -9,6 +8,16 @@ from tools.add_company import (
     remove_company,
     validate_ashby_endpoint,
 )
+
+
+def _mock_conn(status: int, payload: bytes, reason: str = "OK") -> MagicMock:
+    resp = MagicMock()
+    resp.status = status
+    resp.reason = reason
+    resp.read.return_value = payload
+    conn = MagicMock()
+    conn.getresponse.return_value = resp
+    return conn
 
 
 def test_extract_slug():
@@ -21,38 +30,28 @@ def test_extract_slug():
 
 def test_ashby_endpoint_success():
     payload = {"jobs": [{"id": "1", "title": "Software Engineer", "isListed": True}]}
-    mock_resp = MagicMock()
-    mock_resp.read.return_value = json.dumps(payload).encode("utf-8")
-    mock_resp.__enter__.return_value = mock_resp
+    conn = _mock_conn(200, json.dumps(payload).encode("utf-8"))
 
-    with patch("urllib.request.urlopen", return_value=mock_resp):
-        is_valid, msg, data = validate_ashby_endpoint("https://example.com/api")
+    with patch("tools.add_company.HTTPSConnection", return_value=conn):
+        is_valid, msg, data = validate_ashby_endpoint("https://api.ashbyhq.com/posting-api/job-board/demo")
         assert is_valid is True
         assert "Valid Ashby" in msg
         assert data == payload
 
 
 def test_ashby_endpoint_invalid_payload():
-    mock_resp = MagicMock()
-    mock_resp.read.return_value = json.dumps({"error": "not found"}).encode("utf-8")
-    mock_resp.__enter__.return_value = mock_resp
+    conn = _mock_conn(200, json.dumps({"error": "not found"}).encode("utf-8"))
 
-    with patch("urllib.request.urlopen", return_value=mock_resp):
-        is_valid, msg, data = validate_ashby_endpoint("https://example.com/api")
+    with patch("tools.add_company.HTTPSConnection", return_value=conn):
+        is_valid, msg, data = validate_ashby_endpoint("https://api.ashbyhq.com/posting-api/job-board/demo")
         assert is_valid is False
         assert data is None
 
 
 def test_ashby_endpoint_http_error():
-    err = urllib.error.HTTPError(
-        url="https://example.com/api",
-        code=404,
-        msg="Not Found",
-        hdrs={},
-        fp=None,
-    )
-    with patch("urllib.request.urlopen", side_effect=err):
-        is_valid, msg, data = validate_ashby_endpoint("https://example.com/api")
+    conn = _mock_conn(404, b"Not Found", reason="Not Found")
+    with patch("tools.add_company.HTTPSConnection", return_value=conn):
+        is_valid, msg, data = validate_ashby_endpoint("https://api.ashbyhq.com/posting-api/job-board/demo")
         assert is_valid is False
         assert "HTTP 404" in msg
         assert data is None

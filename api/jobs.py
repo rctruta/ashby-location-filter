@@ -3,69 +3,97 @@
 Receives requests with ?company=<slug>, fetches live postings from Ashby's API,
 injects CORS headers, and returns the listed job postings payload.
 """
+from http.client import HTTPSConnection
 from http.server import BaseHTTPRequestHandler
 import json
 from pathlib import Path
 import re
-import urllib.error
 import urllib.parse
-import urllib.request
 
-MANIFEST_PATH = Path(__file__).resolve().parent.parent / "docs" / "data" / "manifest.json"
+DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
+MANIFEST_PATH = DATA_DIR / "manifest.json"
+ALLOWED_HOSTS = frozenset({"api.ashbyhq.com"})
+SLUG_PATTERN = r"^[a-z0-9_-]+$"
+ASHBY_BOARD_PATH_PATTERN = r"^/posting-api/job-board/[a-zA-Z0-9_-]+$"
 
 
 def resolve_endpoint(company_slug: str) -> str | None:
     """Derive Ashby API URL from manifest without hardcoded URLs."""
-    slug = re.sub(r"[^a-zA-Z0-9_-]", "", company_slug.strip().lower())
-    if not slug:
+    slug = company_slug.strip().lower()
+    if not re.fullmatch(SLUG_PATTERN, slug):
         return None
-    if MANIFEST_PATH.is_file():
+    try:
         manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-        for c in manifest.get("companies", []):
-            if c.get("id") == slug:
-                return c.get("feed_url")
-        companies = manifest.get("companies", [])
-        if companies:
-            sample = str(companies[0].get("feed_url", ""))
-            return re.sub(r"/[^/]+$", f"/{slug}", sample)
+    except FileNotFoundError:
+        return None
+    for c in manifest.get("companies", []):
+        if c.get("id") == slug:
+            return c.get("feed_url")
+    companies = manifest.get("companies", [])
+    if companies:
+        sample = str(companies[0].get("feed_url", ""))
+        return re.sub(r"/[^/]+$", f"/{slug}", sample)
     return None
+
+
+def _find_synthetic_feed(slug: str) -> Path | None:
+    """Resolve a synthetic feed strictly from existing files in DATA_DIR."""
+    if not re.fullmatch(SLUG_PATTERN, slug):
+        return None
+    available = {p.stem: p for p in DATA_DIR.glob("crafty*.json")}
+    return available.get(slug)
 
 
 def fetch_company_jobs(slug: str) -> tuple[int, dict]:
     """Fetch live jobs for a company slug, supporting local/synthetic test feeds."""
-    local_path = Path(__file__).resolve().parent.parent / "docs" / "data" / f"{slug}.json"
-    if local_path.is_file() and slug.startswith("crafty"):
-        data = json.loads(local_path.read_text(encoding="utf-8"))
-        jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
-        return 200, {
-            "company": slug,
-            "jobs": jobs,
-            "total": len(jobs),
-            "synthetic": True,
-        }
+    clean_slug = slug.strip().lower()
+    if not re.fullmatch(SLUG_PATTERN, clean_slug):
+        return 400, {"error": "Invalid company slug"}
 
-    url = resolve_endpoint(slug)
-    if not url or urllib.parse.urlparse(url).scheme != "https":
-        return 400, {"error": "Invalid company slug or missing configuration"}
-
-    # Scheme is strictly validated as https above.
-    req = urllib.request.Request(  # noqa: S310
-        url,
-        headers={"User-Agent": "ashby-location-filter/1.0"},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=10) as resp:  # noqa: S310
-            data = json.loads(resp.read().decode("utf-8"))
+    if clean_slug.startswith("crafty"):
+        local_path = _find_synthetic_feed(clean_slug)
+        if local_path is not None:
+            data = json.loads(local_path.read_text(encoding="utf-8"))
             jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
             return 200, {
-                "company": slug,
+                "company": clean_slug,
                 "jobs": jobs,
                 "total": len(jobs),
+                "synthetic": True,
             }
-    except urllib.error.HTTPError as e:
-        return e.code, {"error": f"Upstream Ashby API returned HTTP {e.code}"}
+
+    url = resolve_endpoint(clean_slug)
+    parsed = urllib.parse.urlparse(url or "")
+    host = (parsed.hostname or "").lower()
+    req_path = parsed.path or ""
+    if (
+        parsed.scheme != "https"
+        or host not in ALLOWED_HOSTS
+        or parsed.query
+        or not re.fullmatch(ASHBY_BOARD_PATH_PATTERN, req_path)
+    ):
+        return 400, {"error": "Invalid company slug or disallowed upstream host"}
+
+    conn = HTTPSConnection(host, port=parsed.port or 443, timeout=10)
+    try:
+        conn.request("GET", req_path, headers={"User-Agent": "ashby-location-filter/1.0"})
+        resp = conn.getresponse()
+        raw = resp.read()
+        if resp.status >= 400:
+            return resp.status, {"error": f"Upstream Ashby API returned HTTP {resp.status}"}
+        if resp.status >= 300:
+            return 502, {"error": f"Unexpected redirect HTTP {resp.status} from Ashby API"}
+        data = json.loads(raw.decode("utf-8"))
+        jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
+        return 200, {
+            "company": clean_slug,
+            "jobs": jobs,
+            "total": len(jobs),
+        }
     except Exception as e:
         return 502, {"error": f"Failed to contact Ashby API: {e}"}
+    finally:
+        conn.close()
 
 
 class handler(BaseHTTPRequestHandler):

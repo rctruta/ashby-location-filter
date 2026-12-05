@@ -22,9 +22,11 @@ jobs:
         run: |
           uv sync
       - name: Fetch and diff snapshots
+        env:
+          INPUT_COMPANY: ${{ inputs.company }}
         run: |
-          if [ -n "${{ inputs.company }}" ]; then
-            .venv/bin/python -m tools.publish_snapshot --company "${{ inputs.company }}"
+          if [ -n "$INPUT_COMPANY" ]; then
+            .venv/bin/python -m tools.publish_snapshot --company "$INPUT_COMPANY"
           else
             .venv/bin/python -m tools.publish_snapshot --all
           fi

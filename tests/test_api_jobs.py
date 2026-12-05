@@ -1,9 +1,18 @@
 """Tests for serverless endpoint api/jobs.py."""
 import json
 from unittest.mock import MagicMock, patch
-import urllib.error
 
 from api.jobs import fetch_company_jobs, resolve_endpoint
+
+
+def _mock_conn(status: int, payload: bytes, reason: str = "OK") -> MagicMock:
+    resp = MagicMock()
+    resp.status = status
+    resp.reason = reason
+    resp.read.return_value = payload
+    conn = MagicMock()
+    conn.getresponse.return_value = resp
+    return conn
 
 
 def test_resolve_endpoint():
@@ -17,11 +26,9 @@ def test_resolve_endpoint():
 
 def test_fetch_company_jobs_success():
     mock_payload = {"jobs": [{"id": "j1", "title": "Staff Engineer", "isListed": True}]}
-    mock_resp = MagicMock()
-    mock_resp.read.return_value = json.dumps(mock_payload).encode("utf-8")
-    mock_resp.__enter__.return_value = mock_resp
+    conn = _mock_conn(200, json.dumps(mock_payload).encode("utf-8"))
 
-    with patch("urllib.request.urlopen", return_value=mock_resp):
+    with patch("api.jobs.HTTPSConnection", return_value=conn):
         status, body = fetch_company_jobs("cohere")
         assert status == 200
         assert body["company"] == "cohere"
@@ -30,14 +37,8 @@ def test_fetch_company_jobs_success():
 
 
 def test_fetch_company_jobs_http_error():
-    err = urllib.error.HTTPError(
-        url="https://example.com/api",
-        code=404,
-        msg="Not Found",
-        hdrs={},
-        fp=None,
-    )
-    with patch("urllib.request.urlopen", side_effect=err):
+    conn = _mock_conn(404, b"Not Found", reason="Not Found")
+    with patch("api.jobs.HTTPSConnection", return_value=conn):
         status, body = fetch_company_jobs("nonexistent")
         assert status == 404
         assert "HTTP 404" in body["error"]
@@ -49,3 +50,9 @@ def test_fetch_company_jobs_synthetic():
     assert body["company"] == "crafty_testing"
     assert body["synthetic"] is True
     assert body["total"] > 0
+
+
+def test_fetch_company_jobs_rejects_path_traversal():
+    status, body = fetch_company_jobs("crafty/../../etc/passwd")
+    assert status == 400
+    assert "Invalid" in body["error"]

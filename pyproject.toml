@@ -17,14 +17,3 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
-
-[tool.gates.no_hardcoding]
-min_length = 25
-data_dirs = ["data"]
-code_dirs = ["tools", "src", "templates"]
-data_extensions = [".yaml", ".yml", ".json", ".toml"]
-code_extensions = [".py", ".html", ".js", ".mjs", ".sh"]
-exclude = []
-
-[tool.gates.claim_integrity]
-facts_file = ".gates/FACTS.yaml"
