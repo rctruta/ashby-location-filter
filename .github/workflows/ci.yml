@@ -24,7 +24,9 @@ jobs:
           .venv/bin/pytest
           if [ -f package.json ] && command -v npm >/dev/null 2>&1; then
             npm test
-            [ -f package-lock.json ] && npm audit --audit-level=high
+            if [ -f package-lock.json ]; then
+              npm audit --audit-level=high
+            fi
           fi
 
   gates:  # required status-check context: pre-commit + Level-4 ai-sec-gate (contents: read)

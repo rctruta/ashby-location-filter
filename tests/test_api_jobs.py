@@ -50,3 +50,9 @@ def test_fetch_company_jobs_synthetic():
     assert body["company"] == "crafty_testing"
     assert body["synthetic"] is True
     assert body["total"] > 0
+
+
+def test_fetch_company_jobs_rejects_path_traversal():
+    status, body = fetch_company_jobs("crafty/../../etc/passwd")
+    assert status == 400
+    assert "Invalid" in body["error"]

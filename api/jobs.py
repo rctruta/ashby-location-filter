@@ -10,14 +10,17 @@ from pathlib import Path
 import re
 import urllib.parse
 
-MANIFEST_PATH = Path(__file__).resolve().parent.parent / "docs" / "data" / "manifest.json"
+DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
+MANIFEST_PATH = DATA_DIR / "manifest.json"
 ALLOWED_HOSTS = frozenset({"api.ashbyhq.com"})
+SLUG_PATTERN = r"^[a-z0-9_-]+$"
+ASHBY_BOARD_PATH_PATTERN = r"^/posting-api/job-board/[a-zA-Z0-9_-]+$"
 
 
 def resolve_endpoint(company_slug: str) -> str | None:
     """Derive Ashby API URL from manifest without hardcoded URLs."""
-    slug = re.sub(r"[^a-zA-Z0-9_-]", "", company_slug.strip().lower())
-    if not slug:
+    slug = company_slug.strip().lower()
+    if not re.fullmatch(SLUG_PATTERN, slug):
         return None
     try:
         manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
@@ -33,32 +36,43 @@ def resolve_endpoint(company_slug: str) -> str | None:
     return None
 
 
+def _find_synthetic_feed(slug: str) -> Path | None:
+    """Resolve a synthetic feed strictly from existing files in DATA_DIR."""
+    if not re.fullmatch(SLUG_PATTERN, slug):
+        return None
+    available = {p.stem: p for p in DATA_DIR.glob("crafty*.json")}
+    return available.get(slug)
+
+
 def fetch_company_jobs(slug: str) -> tuple[int, dict]:
     """Fetch live jobs for a company slug, supporting local/synthetic test feeds."""
-    if slug.startswith("crafty"):
-        local_path = Path(__file__).resolve().parent.parent / "docs" / "data" / f"{slug}.json"
-        try:
+    clean_slug = slug.strip().lower()
+    if not re.fullmatch(SLUG_PATTERN, clean_slug):
+        return 400, {"error": "Invalid company slug"}
+
+    if clean_slug.startswith("crafty"):
+        local_path = _find_synthetic_feed(clean_slug)
+        if local_path is not None:
             data = json.loads(local_path.read_text(encoding="utf-8"))
-        except FileNotFoundError:
-            pass
-        else:
             jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
             return 200, {
-                "company": slug,
+                "company": clean_slug,
                 "jobs": jobs,
                 "total": len(jobs),
                 "synthetic": True,
             }
 
-    url = resolve_endpoint(slug)
+    url = resolve_endpoint(clean_slug)
     parsed = urllib.parse.urlparse(url or "")
     host = (parsed.hostname or "").lower()
-    if parsed.scheme != "https" or host not in ALLOWED_HOSTS:
+    req_path = parsed.path or ""
+    if (
+        parsed.scheme != "https"
+        or host not in ALLOWED_HOSTS
+        or parsed.query
+        or not re.fullmatch(ASHBY_BOARD_PATH_PATTERN, req_path)
+    ):
         return 400, {"error": "Invalid company slug or disallowed upstream host"}
-
-    req_path = parsed.path or "/"
-    if parsed.query:
-        req_path = f"{req_path}?{parsed.query}"
 
     conn = HTTPSConnection(host, port=parsed.port or 443, timeout=10)
     try:
@@ -72,7 +86,7 @@ def fetch_company_jobs(slug: str) -> tuple[int, dict]:
         data = json.loads(raw.decode("utf-8"))
         jobs = [j for j in data.get("jobs", []) if j.get("isListed") is not False]
         return 200, {
-            "company": slug,
+            "company": clean_slug,
             "jobs": jobs,
             "total": len(jobs),
         }
