@@ -22,6 +22,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(ROOT_DIR, "docs", "data", "manifest.json");
 const DATA_DIR = path.join(ROOT_DIR, "docs", "data");
+const PKG = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "package.json"), "utf8"));
+const SLUG_RE = /^[a-z0-9_-]+$/;
 
 const DEFAULT_COMPANIES = [
   { id: "ashby", name: "Ashby", provider: "Ashby" },
@@ -29,8 +31,8 @@ const DEFAULT_COMPANIES = [
 ];
 
 export const SERVER_INFO = {
-  name: "ashby-location-filter",
-  version: "0.3.0",
+  name: PKG.name,
+  version: PKG.version,
 };
 
 export const TOOLS = [
@@ -125,18 +127,39 @@ export const TOOLS = [
 ];
 
 function readManifest(includeTest = false) {
-  if (!fs.existsSync(MANIFEST_PATH)) return DEFAULT_COMPANIES;
-  const raw = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"));
+  let raw;
+  try {
+    raw = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"));
+  } catch (err) {
+    if (err && err.code === "ENOENT") return DEFAULT_COMPANIES;
+    throw err;
+  }
   const companies = raw.companies || [];
   return companies.filter((c) => includeTest || !c.test_only);
 }
 
-async function loadCompanyJobs(companySlug, trackedCompanies) {
-  const cleanSlug = companySlug.trim().toLowerCase().replace(/[^a-z0-9_-]/g, "");
-  const tracked = trackedCompanies.find((c) => c.id.toLowerCase() === cleanSlug);
-  const localFile = path.join(DATA_DIR, `${cleanSlug}.json`);
+function findLocalSnapshot(cleanSlug) {
+  let entries;
+  try {
+    entries = fs.readdirSync(DATA_DIR);
+  } catch (err) {
+    if (err && err.code === "ENOENT") return null;
+    throw err;
+  }
+  const wanted = `${cleanSlug}.json`;
+  const match = entries.find((name) => name === wanted && name !== "manifest.json");
+  return match ? path.join(DATA_DIR, match) : null;
+}
 
-  if (fs.existsSync(localFile)) {
+async function loadCompanyJobs(companySlug, trackedCompanies) {
+  const cleanSlug = String(companySlug || "").trim().toLowerCase();
+  if (!SLUG_RE.test(cleanSlug)) {
+    throw new Error(`Invalid company slug '${companySlug}'`);
+  }
+  const tracked = trackedCompanies.find((c) => c.id.toLowerCase() === cleanSlug);
+  const localFile = findLocalSnapshot(cleanSlug);
+
+  if (localFile !== null) {
     const data = JSON.parse(fs.readFileSync(localFile, "utf8"));
     return {
       company: tracked ? tracked.name : cleanSlug,
@@ -145,10 +168,11 @@ async function loadCompanyJobs(companySlug, trackedCompanies) {
     };
   }
 
-  // Fallback: fetch live from Ashby's public Posting API
+  // Fallback: fetch live from Ashby's public Posting API (host-pinned, no redirects)
   const url = `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(cleanSlug)}`;
   const resp = await fetch(url, {
-    headers: { "User-Agent": "ashby-location-filter-mcp/0.2.0" },
+    redirect: "error",
+    headers: { "User-Agent": `ashby-location-filter-mcp/${PKG.version}` },
   });
   if (!resp.ok) {
     throw new Error(`Ashby API returned HTTP ${resp.status} for company '${cleanSlug}'`);
