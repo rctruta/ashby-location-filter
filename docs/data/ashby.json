@@ -3,7 +3,7 @@
   "board": "Ashby",
   "provider": "Ashby",
   "feed_url": "https://api.ashbyhq.com/posting-api/job-board/ashby",
-  "downloaded": "2026-11-24"
+  "downloaded": "2026-12-11"
  },
  "jobs": [
   {
@@ -316,165 +316,6 @@
    "isListed": true
   },
   {
-   "id": "f40ef345-82a8-4956-9150-193b4fdf8183",
-   "title": "Senior Product Designer",
-   "department": "Design",
-   "team": "Design",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Austin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Texas",
-       "addressCountry": "USA",
-       "addressLocality": "Austin"
-      }
-     }
-    },
-    {
-     "location": "Los Angeles",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "USA",
-       "addressLocality": "Los Angeles"
-      }
-     }
-    },
-    {
-     "location": "Portland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Oregon",
-       "addressCountry": "USA",
-       "addressLocality": "Portland"
-      }
-     }
-    },
-    {
-     "location": "Salt Lake City",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Utah",
-       "addressCountry": "USA",
-       "addressLocality": "Salt Lake City"
-      }
-     }
-    },
-    {
-     "location": "Waterloo",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Waterloo"
-      }
-     }
-    },
-    {
-     "location": "Boston",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Massachusetts",
-       "addressCountry": "USA",
-       "addressLocality": "Boston"
-      }
-     }
-    },
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Seattle",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "USA",
-       "addressLocality": "Seattle"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "USA",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "CA",
-       "addressCountry": "USA",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "Vancouver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "British Columbia",
-       "addressCountry": "Canada",
-       "addressLocality": "Vancouver"
-      }
-     }
-    },
-    {
-     "location": "Denver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Colorado",
-       "addressCountry": "USA",
-       "addressLocality": "Denver"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    },
-    {
-     "location": "Chicago",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Illinois",
-       "addressCountry": "USA",
-       "addressLocality": "Chicago"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/f40ef345-82a8-4956-9150-193b4fdf8183",
-   "isListed": true
-  },
-  {
    "id": "d573471b-2005-482c-9fbf-d1df9550cb57",
    "title": "Engineering Manager - UK",
    "department": "Engineering",
@@ -719,7 +560,7 @@
   },
   {
    "id": "56941cfb-f595-4df7-9051-d514fffbe113",
-   "title": "Recruiting Operations Consultant",
+   "title": "Recruiting Operations Consultant - EMEA",
    "department": "Customer Success",
    "team": "Dedicated Customer Success",
    "workplaceType": "Remote",
@@ -2502,132 +2343,6 @@
    "isListed": true
   },
   {
-   "id": "51061458-3a38-4bea-84f4-7ea0ac3e417f",
-   "title": "Product Support Specialist - EMEA",
-   "department": "Customer Success",
-   "team": "Technical Support",
-   "workplaceType": "Remote",
-   "location": "United Kingdom",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United Kingdom",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Germany",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Germany",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Ireland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Ireland",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Madrid",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Madrid",
-       "addressCountry": "Spain",
-       "addressLocality": "Madrid"
-      }
-     }
-    },
-    {
-     "location": "Czech Republic",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Czech Republic",
-       "addressCountry": "Czech Republic",
-       "addressLocality": "Prague"
-      }
-     }
-    },
-    {
-     "location": "Poland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Poland",
-       "addressCountry": "Poland",
-       "addressLocality": "Warsaw"
-      }
-     }
-    },
-    {
-     "location": "Barcelona",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Catalonia",
-       "addressCountry": "Spain",
-       "addressLocality": "Barcelona"
-      }
-     }
-    },
-    {
-     "location": "Spain",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Spain"
-      }
-     }
-    },
-    {
-     "location": "Netherlands",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Netherlands",
-       "addressLocality": "Amsterdam"
-      }
-     }
-    },
-    {
-     "location": "London",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "London"
-      }
-     }
-    },
-    {
-     "location": "France",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "France",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Hungary",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Hungary",
-       "addressCountry": "Hungary",
-       "addressLocality": "Budapest"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/51061458-3a38-4bea-84f4-7ea0ac3e417f",
-   "isListed": true
-  },
-  {
    "id": "d46e79d4-43fd-477f-aa06-25b604715223",
    "title": "Strategy & Operations, Customer Success",
    "department": "Sales",
@@ -2658,7 +2373,7 @@
   },
   {
    "id": "fe44e5a8-1b61-4330-a02d-7f7b66f5ade2",
-   "title": "Senior Strategic Implementation Specialist - Americas",
+   "title": "Senior Strategic Implementation Specialist - Americas (EST)",
    "department": "Customer Success",
    "team": "Professional Services",
    "workplaceType": "Remote",
@@ -2788,75 +2503,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/Ashby/e1d3d4ee-8d23-4433-be21-385df9d263c4",
-   "isListed": true
-  },
-  {
-   "id": "92f723a8-6fb1-4314-a311-8fcf25ea286b",
-   "title": "Mid Market Account Executive - Americas (West)",
-   "department": "Sales",
-   "team": "Sales",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Austin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Texas",
-       "addressCountry": "USA",
-       "addressLocality": "Austin"
-      }
-     }
-    },
-    {
-     "location": "Los Angeles",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "USA",
-       "addressLocality": "Los Angeles"
-      }
-     }
-    },
-    {
-     "location": "Salt Lake City",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Utah",
-       "addressCountry": "USA",
-       "addressLocality": "Salt Lake City"
-      }
-     }
-    },
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "CA",
-       "addressCountry": "USA",
-       "addressLocality": "San Francisco"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/92f723a8-6fb1-4314-a311-8fcf25ea286b",
    "isListed": true
   },
   {
@@ -3118,35 +2764,6 @@
    "isListed": true
   },
   {
-   "id": "be52a88a-02c5-445f-a7c6-60c96b80f19c",
-   "title": "Mid-Market Implementation Specialist - Americas",
-   "department": "Customer Success",
-   "team": "Professional Services",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/be52a88a-02c5-445f-a7c6-60c96b80f19c",
-   "isListed": true
-  },
-  {
    "id": "188cc71b-a625-4022-94dc-7c43fa1a8b06",
    "title": "Design Engineer - EU",
    "department": "Engineering",
@@ -3274,83 +2891,6 @@
    "isListed": true
   },
   {
-   "id": "35a01a05-8efd-4bc3-a4bf-0a31d902102d",
-   "title": "Manager of Implementations, High Touch - EMEA",
-   "department": "Customer Success",
-   "team": "Professional Services",
-   "workplaceType": "Remote",
-   "location": "Remote - European Union",
-   "address": {
-    "postalAddress": {
-     "postalCode": "",
-     "addressRegion": "",
-     "addressCountry": "European Union",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "United Kingdom",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "United Kingdom",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Birmingham",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "Birmingham"
-      }
-     }
-    },
-    {
-     "location": "Bristol",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "United Kingdom",
-       "addressLocality": "Bristol"
-      }
-     }
-    },
-    {
-     "location": "Germany",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Germany",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Ireland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Ireland",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Spain",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Spain"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/35a01a05-8efd-4bc3-a4bf-0a31d902102d",
-   "isListed": true
-  },
-  {
    "id": "cb45928e-c7c7-4163-84d0-a962755a3593",
    "title": "Design Engineer - UK",
    "department": "Engineering",
@@ -3439,65 +2979,6 @@
    "isListed": true
   },
   {
-   "id": "95aecf44-abba-4d06-8fea-7987b6ea9db5",
-   "title": "Manager, Product Support - APAC",
-   "department": "Customer Success",
-   "team": "Technical Support",
-   "workplaceType": "Remote",
-   "location": "Australia",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "New South Wales",
-     "addressCountry": "Australia",
-     "addressLocality": "Sydney"
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Singapore",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Singapore",
-       "addressCountry": "Singapore",
-       "addressLocality": "Singapore"
-      }
-     }
-    },
-    {
-     "location": "South Korea",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "South Korea",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Philippines",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Metro Manila",
-       "addressCountry": "Philippines",
-       "addressLocality": "Manila"
-      }
-     }
-    },
-    {
-     "location": "Japan",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Tokyo",
-       "addressCountry": "Japan",
-       "addressLocality": "Tokyo"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/95aecf44-abba-4d06-8fea-7987b6ea9db5",
-   "isListed": true
-  },
-  {
    "id": "206c6a86-74e3-4fcf-9175-fdfe07858676",
    "title": "Manager of Renewals, SMB",
    "department": "Customer Success",
@@ -3524,100 +3005,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/Ashby/206c6a86-74e3-4fcf-9175-fdfe07858676",
-   "isListed": true
-  },
-  {
-   "id": "287cf227-c8a7-4f42-81c1-8b1e4de5a33d",
-   "title": "Mid Market Account Executive - EMEA (UKI)",
-   "department": "Sales",
-   "team": "Sales",
-   "workplaceType": "Remote",
-   "location": "United Kingdom",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United Kingdom",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Belgium",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Belgium",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Germany",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Germany",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Switzerland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Switzerland",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Ireland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Ireland",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Austria",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Austria"
-      }
-     }
-    },
-    {
-     "location": "Spain",
-     "address": {
-      "postalAddress": {
-       "addressCountry": "Spain"
-      }
-     }
-    },
-    {
-     "location": "Stuttgart",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Baden-Wurttemberg",
-       "addressCountry": "Germany",
-       "addressLocality": "Stuttgart"
-      }
-     }
-    },
-    {
-     "location": "Berlin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Germany",
-       "addressLocality": "Berlin"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/287cf227-c8a7-4f42-81c1-8b1e4de5a33d",
    "isListed": true
   },
   {
@@ -3928,6 +3315,24 @@
    "isListed": true
   },
   {
+   "id": "ebd055d2-aaa0-4ecc-ad6f-9d284d153db5",
+   "title": "HR Business Partner, EPD",
+   "department": "People & Talent",
+   "team": "People & Talent",
+   "workplaceType": "Remote",
+   "location": "Remote - US",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "",
+     "addressCountry": "United States",
+     "addressLocality": ""
+    }
+   },
+   "secondaryLocations": [],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/ebd055d2-aaa0-4ecc-ad6f-9d284d153db5",
+   "isListed": true
+  },
+  {
    "id": "7d8ec4fe-50aa-4d7e-9eec-db7b2d14bcbd",
    "title": "Mid-Market Solutions Engineering Manager",
    "department": "Sales",
@@ -4086,173 +3491,6 @@
    "isListed": true
   },
   {
-   "id": "2373fcd5-144b-4d66-a98b-dd0efb4eb9d1",
-   "title": "Staff Product Designer",
-   "department": "Design",
-   "team": "Design",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Austin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Texas",
-       "addressCountry": "USA",
-       "addressLocality": "Austin"
-      }
-     }
-    },
-    {
-     "location": "Los Angeles",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "USA",
-       "addressLocality": "Los Angeles"
-      }
-     }
-    },
-    {
-     "location": "Portland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Oregon",
-       "addressCountry": "USA",
-       "addressLocality": "Portland"
-      }
-     }
-    },
-    {
-     "location": "Salt Lake City",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Utah",
-       "addressCountry": "USA",
-       "addressLocality": "Salt Lake City"
-      }
-     }
-    },
-    {
-     "location": "Boston",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Massachusetts",
-       "addressCountry": "USA",
-       "addressLocality": "Boston"
-      }
-     }
-    },
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Seattle",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "USA",
-       "addressLocality": "Seattle"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "USA",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "CA",
-       "addressCountry": "USA",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "Vancouver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "British Columbia",
-       "addressCountry": "Canada",
-       "addressLocality": "Vancouver"
-      }
-     }
-    },
-    {
-     "location": "Denver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Colorado",
-       "addressCountry": "USA",
-       "addressLocality": "Denver"
-      }
-     }
-    },
-    {
-     "location": "Toronto",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Ontario",
-       "addressCountry": "Canada",
-       "addressLocality": "Toronto"
-      }
-     }
-    },
-    {
-     "location": "Chicago",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Illinois",
-       "addressCountry": "USA",
-       "addressLocality": "Chicago"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/2373fcd5-144b-4d66-a98b-dd0efb4eb9d1",
-   "isListed": true
-  },
-  {
-   "id": "5d4b0ed6-da8c-4377-a43a-c45bf90a0073",
-   "title": "Sr. Total Rewards Manager",
-   "department": "People & Talent",
-   "team": "Human Resources",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/5d4b0ed6-da8c-4377-a43a-c45bf90a0073",
-   "isListed": true
-  },
-  {
    "id": "2b401986-a491-4f9b-9c22-63079bcd64c2",
    "title": "Strategic Customer Success Manager - Americas",
    "department": "Customer Success",
@@ -4279,24 +3517,6 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/Ashby/2b401986-a491-4f9b-9c22-63079bcd64c2",
-   "isListed": true
-  },
-  {
-   "id": "1290fe74-72f6-4544-ad7d-562f89ecd780",
-   "title": "Sr. Product Marketing Manager, Enterprise",
-   "department": "Marketing",
-   "team": "Product Marketing",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/1290fe74-72f6-4544-ad7d-562f89ecd780",
    "isListed": true
   },
   {
@@ -4403,95 +3623,6 @@
    },
    "secondaryLocations": [],
    "jobUrl": "https://jobs.ashbyhq.com/Ashby/43417a55-d261-4351-9841-7d15551a91b9",
-   "isListed": true
-  },
-  {
-   "id": "db46ff5d-e469-4bba-b8af-c55ac04f311f",
-   "title": "Data Analytics Manager",
-   "department": "Data",
-   "team": "Data",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Austin",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Texas",
-       "addressCountry": "USA",
-       "addressLocality": "Austin"
-      }
-     }
-    },
-    {
-     "location": "Los Angeles",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "California",
-       "addressCountry": "USA",
-       "addressLocality": "Los Angeles"
-      }
-     }
-    },
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Seattle",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Washington",
-       "addressCountry": "USA",
-       "addressLocality": "Seattle"
-      }
-     }
-    },
-    {
-     "location": "New York",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "New York",
-       "addressCountry": "USA",
-       "addressLocality": "New York"
-      }
-     }
-    },
-    {
-     "location": "San Francisco",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "CA",
-       "addressCountry": "USA",
-       "addressLocality": "San Francisco"
-      }
-     }
-    },
-    {
-     "location": "Denver",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Colorado",
-       "addressCountry": "USA",
-       "addressLocality": "Denver"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/db46ff5d-e469-4bba-b8af-c55ac04f311f",
    "isListed": true
   },
   {
@@ -4638,74 +3769,6 @@
    "isListed": true
   },
   {
-   "id": "c62ec47a-8de9-4781-b1f7-563a229c4e90",
-   "title": "GTM Systems Analyst",
-   "department": "Sales",
-   "team": "Revenue Operations",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Remote - European Union",
-     "address": {
-      "postalAddress": {
-       "postalCode": "",
-       "addressRegion": "",
-       "addressCountry": "European Union",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    },
-    {
-     "location": "Ireland",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Ireland",
-       "addressLocality": ""
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/c62ec47a-8de9-4781-b1f7-563a229c4e90",
-   "isListed": true
-  },
-  {
-   "id": "a819e537-3a23-4615-bbf8-4ee065d7e25d",
-   "title": "HR Business Partner, EMEA",
-   "department": "People & Talent",
-   "team": "People & Talent",
-   "workplaceType": "Remote",
-   "location": "United Kingdom",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United Kingdom",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/a819e537-3a23-4615-bbf8-4ee065d7e25d",
-   "isListed": true
-  },
-  {
    "id": "38281574-0880-473a-a4f1-bfbb7eedfa18",
    "title": "Mid-Market Customer Success Manager - Americas",
    "department": "Customer Success",
@@ -4753,10 +3816,10 @@
    "isListed": true
   },
   {
-   "id": "1f2542f3-4cb1-417a-8661-d0a52515d34c",
-   "title": "Senior Paid Marketing Manager",
-   "department": "Marketing",
-   "team": "Demand Generation",
+   "id": "e2658f41-bf91-4e0c-90b3-652ddb7dda50",
+   "title": "Director of Knowledge Management - NAMER",
+   "department": "Customer Success",
+   "team": "Support Operations",
    "workplaceType": "Remote",
    "location": "Remote - US",
    "address": {
@@ -4766,8 +3829,19 @@
      "addressLocality": ""
     }
    },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/1f2542f3-4cb1-417a-8661-d0a52515d34c",
+   "secondaryLocations": [
+    {
+     "location": "Remote - Canada",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Canada",
+       "addressLocality": ""
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/e2658f41-bf91-4e0c-90b3-652ddb7dda50",
    "isListed": true
   },
   {
@@ -4983,24 +4057,6 @@
    "isListed": true
   },
   {
-   "id": "43095123-207d-4b0e-bcfe-3c6629ac1ed7",
-   "title": "Product Marketing Manager, Release Marketer",
-   "department": "Marketing",
-   "team": "Product Marketing",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/43095123-207d-4b0e-bcfe-3c6629ac1ed7",
-   "isListed": true
-  },
-  {
    "id": "5d4863d7-e1d9-4f4e-aed4-79d558185ac9",
    "title": "Head of Platform & Infrastructure Engineering",
    "department": "Engineering",
@@ -5026,12 +4082,32 @@
      }
     },
     {
+     "location": "United Kingdom",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "United Kingdom",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
      "location": "Los Angeles",
      "address": {
       "postalAddress": {
        "addressRegion": "California",
        "addressCountry": "USA",
        "addressLocality": "Los Angeles"
+      }
+     }
+    },
+    {
+     "location": "Remote - Canada",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Canada",
+       "addressLocality": ""
       }
      }
     },
@@ -5066,35 +4142,6 @@
      }
     },
     {
-     "location": "Chicago",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "Illinois",
-       "addressCountry": "USA",
-       "addressLocality": "Chicago"
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/5d4863d7-e1d9-4f4e-aed4-79d558185ac9",
-   "isListed": true
-  },
-  {
-   "id": "7f0f3837-3433-4ffe-8842-f3dbc3b621da",
-   "title": "Head of Platform & Infrastructure Engineering",
-   "department": "Engineering",
-   "team": "Americas Engineering",
-   "workplaceType": "Remote",
-   "location": "Remote - Canada",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "Canada",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
      "location": "Vancouver",
      "address": {
       "postalAddress": {
@@ -5113,85 +4160,19 @@
        "addressLocality": "Toronto"
       }
      }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/7f0f3837-3433-4ffe-8842-f3dbc3b621da",
-   "isListed": true
-  },
-  {
-   "id": "debff2b9-3833-47a6-9489-de4e7ab45ee0",
-   "title": "Head of Platform & Infrastructure Engineering",
-   "department": "Engineering",
-   "team": "Americas Engineering",
-   "workplaceType": "Remote",
-   "location": "United Kingdom",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United Kingdom",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/debff2b9-3833-47a6-9489-de4e7ab45ee0",
-   "isListed": true
-  },
-  {
-   "id": "46998ea2-cea7-47c0-9812-238f161b6fc7",
-   "title": "Support Manager - Americas",
-   "department": "Customer Success",
-   "team": "Technical Support",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
+    },
     {
-     "location": "Remote - Canada",
+     "location": "Chicago",
      "address": {
       "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
+       "addressRegion": "Illinois",
+       "addressCountry": "USA",
+       "addressLocality": "Chicago"
       }
      }
     }
    ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/46998ea2-cea7-47c0-9812-238f161b6fc7",
-   "isListed": true
-  },
-  {
-   "id": "dfc35159-ffe5-4d42-bea3-552b5dc17628",
-   "title": "Enterprise Solutions Engineering Manager",
-   "department": "Sales",
-   "team": "Solutions Engineering",
-   "workplaceType": "Remote",
-   "location": "Remote - US",
-   "address": {
-    "postalAddress": {
-     "addressRegion": "",
-     "addressCountry": "United States",
-     "addressLocality": ""
-    }
-   },
-   "secondaryLocations": [
-    {
-     "location": "Remote - Canada",
-     "address": {
-      "postalAddress": {
-       "addressRegion": "",
-       "addressCountry": "Canada",
-       "addressLocality": ""
-      }
-     }
-    }
-   ],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/dfc35159-ffe5-4d42-bea3-552b5dc17628",
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/5d4863d7-e1d9-4f4e-aed4-79d558185ac9",
    "isListed": true
   },
   {
@@ -5251,6 +4232,35 @@
     }
    ],
    "jobUrl": "https://jobs.ashbyhq.com/Ashby/f63dcac2-dfcc-482d-9111-e902f274ce75",
+   "isListed": true
+  },
+  {
+   "id": "f2ba7c39-e5cb-47aa-8b80-74c0426725b7",
+   "title": "Support Engineering Manager - NAMER",
+   "department": "Customer Success",
+   "team": "Support Engineering",
+   "workplaceType": "Remote",
+   "location": "Remote - US",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "",
+     "addressCountry": "United States",
+     "addressLocality": ""
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "Remote - Canada",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Canada",
+       "addressLocality": ""
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/f2ba7c39-e5cb-47aa-8b80-74c0426725b7",
    "isListed": true
   },
   {
@@ -5383,10 +4393,10 @@
    "isListed": true
   },
   {
-   "id": "73a6291f-0b00-47a5-8639-e1504f442d7e",
-   "title": "Content Lead, Customer Advocacy - Americas",
-   "department": "Marketing",
-   "team": "Content",
+   "id": "54714e14-7cbc-4402-b8d4-c0a2dae97299",
+   "title": "Head of Mid Market Sales, Americas",
+   "department": "Sales",
+   "team": "Sales",
    "workplaceType": "Remote",
    "location": "Remote - US",
    "address": {
@@ -5396,23 +4406,519 @@
      "addressLocality": ""
     }
    },
-   "secondaryLocations": [],
-   "jobUrl": "https://jobs.ashbyhq.com/Ashby/73a6291f-0b00-47a5-8639-e1504f442d7e",
+   "secondaryLocations": [
+    {
+     "location": "Remote - Canada",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Canada",
+       "addressLocality": ""
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/54714e14-7cbc-4402-b8d4-c0a2dae97299",
+   "isListed": true
+  },
+  {
+   "id": "ab716e84-25c6-4031-a958-30979dfcbb57",
+   "title": "Technical Support Engineer - APAC",
+   "department": "Customer Success",
+   "team": "Support Engineering",
+   "workplaceType": "Remote",
+   "location": "Australia",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "New South Wales",
+     "addressCountry": "Australia",
+     "addressLocality": "Sydney"
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "New Zealand",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "New Zealand"
+      }
+     }
+    },
+    {
+     "location": "Singapore",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Singapore",
+       "addressCountry": "Singapore",
+       "addressLocality": "Singapore"
+      }
+     }
+    },
+    {
+     "location": "South Korea",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "South Korea",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
+     "location": "Japan",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Tokyo",
+       "addressCountry": "Japan",
+       "addressLocality": "Tokyo"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/ab716e84-25c6-4031-a958-30979dfcbb57",
+   "isListed": true
+  },
+  {
+   "id": "92f723a8-6fb1-4314-a311-8fcf25ea286b",
+   "title": "Mid Market Account Executive - Americas (West)",
+   "department": "Sales",
+   "team": "Sales",
+   "workplaceType": "Remote",
+   "location": "Remote - US",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "",
+     "addressCountry": "United States",
+     "addressLocality": ""
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "Austin",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Texas",
+       "addressCountry": "USA",
+       "addressLocality": "Austin"
+      }
+     }
+    },
+    {
+     "location": "Los Angeles",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "California",
+       "addressCountry": "USA",
+       "addressLocality": "Los Angeles"
+      }
+     }
+    },
+    {
+     "location": "Salt Lake City",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Utah",
+       "addressCountry": "USA",
+       "addressLocality": "Salt Lake City"
+      }
+     }
+    },
+    {
+     "location": "Remote - Canada",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Canada",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
+     "location": "San Francisco",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "CA",
+       "addressCountry": "USA",
+       "addressLocality": "San Francisco"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/92f723a8-6fb1-4314-a311-8fcf25ea286b",
+   "isListed": true
+  },
+  {
+   "id": "80c48f2d-125c-4793-85f5-0fc019222c00",
+   "title": "Manager of Implementations, High Touch - EMEA",
+   "department": "Customer Success",
+   "team": "Professional Services",
+   "workplaceType": "Remote",
+   "location": "Remote - European Union",
+   "address": {
+    "postalAddress": {
+     "postalCode": "",
+     "addressRegion": "",
+     "addressCountry": "European Union",
+     "addressLocality": ""
+    }
+   },
+   "secondaryLocations": [
+    {
+     "location": "United Kingdom",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "United Kingdom",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
+     "location": "Birmingham",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "United Kingdom",
+       "addressLocality": "Birmingham"
+      }
+     }
+    },
+    {
+     "location": "Bristol",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "United Kingdom",
+       "addressLocality": "Bristol"
+      }
+     }
+    },
+    {
+     "location": "Germany",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Germany",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
+     "location": "Ireland",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "",
+       "addressCountry": "Ireland",
+       "addressLocality": ""
+      }
+     }
+    },
+    {
+     "location": "Spain",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Spain"
+      }
+     }
+    }
+   ],
+   "jobUrl": "https://jobs.ashbyhq.com/Ashby/80c48f2d-125c-4793-85f5-0fc019222c00",
    "isListed": true
   }
  ],
  "diff": {
   "new_ids": [
-   "1f7e3bd7-a3a6-4ead-ab68-f126084868e3",
-   "73a6291f-0b00-47a5-8639-e1504f442d7e",
-   "7eebfe58-26ce-4d83-8e87-5e2b1e61a0d9"
+   "54714e14-7cbc-4402-b8d4-c0a2dae97299",
+   "80c48f2d-125c-4793-85f5-0fc019222c00",
+   "ab716e84-25c6-4031-a958-30979dfcbb57",
+   "e2658f41-bf91-4e0c-90b3-652ddb7dda50",
+   "ebd055d2-aaa0-4ecc-ad6f-9d284d153db5",
+   "f2ba7c39-e5cb-47aa-8b80-74c0426725b7"
   ],
   "removed_jobs": [
    {
-    "id": "330eb697-6e76-4033-9e73-7bd6c841a27a",
-    "title": "Support Manager - EMEA",
+    "id": "1290fe74-72f6-4544-ad7d-562f89ecd780",
+    "title": "Sr. Product Marketing Manager, Enterprise",
+    "department": "Marketing",
+    "team": "Product Marketing",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/1290fe74-72f6-4544-ad7d-562f89ecd780",
+    "isListed": true
+   },
+   {
+    "id": "1f2542f3-4cb1-417a-8661-d0a52515d34c",
+    "title": "Senior Paid Marketing Manager",
+    "department": "Marketing",
+    "team": "Demand Generation",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/1f2542f3-4cb1-417a-8661-d0a52515d34c",
+    "isListed": true
+   },
+   {
+    "id": "2373fcd5-144b-4d66-a98b-dd0efb4eb9d1",
+    "title": "Staff Product Designer",
+    "department": "Design",
+    "team": "Design",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Austin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Texas",
+        "addressCountry": "USA",
+        "addressLocality": "Austin"
+       }
+      }
+     },
+     {
+      "location": "Los Angeles",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "USA",
+        "addressLocality": "Los Angeles"
+       }
+      }
+     },
+     {
+      "location": "Portland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Oregon",
+        "addressCountry": "USA",
+        "addressLocality": "Portland"
+       }
+      }
+     },
+     {
+      "location": "Salt Lake City",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Utah",
+        "addressCountry": "USA",
+        "addressLocality": "Salt Lake City"
+       }
+      }
+     },
+     {
+      "location": "Boston",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Massachusetts",
+        "addressCountry": "USA",
+        "addressLocality": "Boston"
+       }
+      }
+     },
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "USA",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "USA",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "San Francisco",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "CA",
+        "addressCountry": "USA",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "Vancouver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "British Columbia",
+        "addressCountry": "Canada",
+        "addressLocality": "Vancouver"
+       }
+      }
+     },
+     {
+      "location": "Denver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Colorado",
+        "addressCountry": "USA",
+        "addressLocality": "Denver"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     },
+     {
+      "location": "Chicago",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Illinois",
+        "addressCountry": "USA",
+        "addressLocality": "Chicago"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/2373fcd5-144b-4d66-a98b-dd0efb4eb9d1",
+    "isListed": true
+   },
+   {
+    "id": "287cf227-c8a7-4f42-81c1-8b1e4de5a33d",
+    "title": "Mid Market Account Executive - EMEA (UKI)",
+    "department": "Sales",
+    "team": "Sales",
+    "workplaceType": "Remote",
+    "location": "United Kingdom",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United Kingdom",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Belgium",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Belgium",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Germany",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Germany",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Switzerland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Switzerland",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Ireland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Ireland",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Austria",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Austria"
+       }
+      }
+     },
+     {
+      "location": "Spain",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Spain"
+       }
+      }
+     },
+     {
+      "location": "Stuttgart",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Baden-Wurttemberg",
+        "addressCountry": "Germany",
+        "addressLocality": "Stuttgart"
+       }
+      }
+     },
+     {
+      "location": "Berlin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Germany",
+        "addressLocality": "Berlin"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/287cf227-c8a7-4f42-81c1-8b1e4de5a33d",
+    "isListed": true
+   },
+   {
+    "id": "35a01a05-8efd-4bc3-a4bf-0a31d902102d",
+    "title": "Manager of Implementations, High Touch - EMEA",
     "department": "Customer Success",
-    "team": "Technical Support",
+    "team": "Professional Services",
     "workplaceType": "Remote",
     "location": "Remote - European Union",
     "address": {
@@ -5435,12 +4941,22 @@
       }
      },
      {
-      "location": "Italy",
+      "location": "Birmingham",
       "address": {
        "postalAddress": {
         "addressRegion": "",
-        "addressCountry": "Italy",
-        "addressLocality": ""
+        "addressCountry": "United Kingdom",
+        "addressLocality": "Birmingham"
+       }
+      }
+     },
+     {
+      "location": "Bristol",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "United Kingdom",
+        "addressLocality": "Bristol"
        }
       }
      },
@@ -5449,16 +4965,6 @@
       "address": {
        "postalAddress": {
         "addressCountry": "Germany",
-        "addressLocality": ""
-       }
-      }
-     },
-     {
-      "location": "Denmark",
-      "address": {
-       "postalAddress": {
-        "addressRegion": "",
-        "addressCountry": "Denmark",
         "addressLocality": ""
        }
       }
@@ -5480,12 +4986,157 @@
         "addressCountry": "Spain"
        }
       }
-     },
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/35a01a05-8efd-4bc3-a4bf-0a31d902102d",
+    "isListed": true
+   },
+   {
+    "id": "43095123-207d-4b0e-bcfe-3c6629ac1ed7",
+    "title": "Product Marketing Manager, Release Marketer",
+    "department": "Marketing",
+    "team": "Product Marketing",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/43095123-207d-4b0e-bcfe-3c6629ac1ed7",
+    "isListed": true
+   },
+   {
+    "id": "46998ea2-cea7-47c0-9812-238f161b6fc7",
+    "title": "Support Manager - Americas",
+    "department": "Customer Success",
+    "team": "Technical Support",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
      {
-      "location": "Portugal",
+      "location": "Remote - Canada",
       "address": {
        "postalAddress": {
-        "addressCountry": "Portugal"
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/46998ea2-cea7-47c0-9812-238f161b6fc7",
+    "isListed": true
+   },
+   {
+    "id": "51061458-3a38-4bea-84f4-7ea0ac3e417f",
+    "title": "Product Support Specialist - EMEA",
+    "department": "Customer Success",
+    "team": "Technical Support",
+    "workplaceType": "Remote",
+    "location": "United Kingdom",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United Kingdom",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Germany",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Germany",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Ireland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Ireland",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Madrid",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Madrid",
+        "addressCountry": "Spain",
+        "addressLocality": "Madrid"
+       }
+      }
+     },
+     {
+      "location": "Czech Republic",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Czech Republic",
+        "addressCountry": "Czech Republic",
+        "addressLocality": "Prague"
+       }
+      }
+     },
+     {
+      "location": "Poland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Poland",
+        "addressCountry": "Poland",
+        "addressLocality": "Warsaw"
+       }
+      }
+     },
+     {
+      "location": "Barcelona",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Catalonia",
+        "addressCountry": "Spain",
+        "addressLocality": "Barcelona"
+       }
+      }
+     },
+     {
+      "location": "Spain",
+      "address": {
+       "postalAddress": {
+        "addressCountry": "Spain"
+       }
+      }
+     },
+     {
+      "location": "Netherlands",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Netherlands",
+        "addressLocality": "Amsterdam"
+       }
+      }
+     },
+     {
+      "location": "London",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "United Kingdom",
+        "addressLocality": "London"
        }
       }
      },
@@ -5498,16 +5149,552 @@
         "addressLocality": ""
        }
       }
+     },
+     {
+      "location": "Hungary",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Hungary",
+        "addressCountry": "Hungary",
+        "addressLocality": "Budapest"
+       }
+      }
      }
     ],
-    "jobUrl": "https://jobs.ashbyhq.com/Ashby/330eb697-6e76-4033-9e73-7bd6c841a27a",
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/51061458-3a38-4bea-84f4-7ea0ac3e417f",
+    "isListed": true
+   },
+   {
+    "id": "5d4b0ed6-da8c-4377-a43a-c45bf90a0073",
+    "title": "Sr. Total Rewards Manager",
+    "department": "People & Talent",
+    "team": "Human Resources",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/5d4b0ed6-da8c-4377-a43a-c45bf90a0073",
+    "isListed": true
+   },
+   {
+    "id": "73a6291f-0b00-47a5-8639-e1504f442d7e",
+    "title": "Content Lead, Customer Advocacy - Americas",
+    "department": "Marketing",
+    "team": "Content",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/73a6291f-0b00-47a5-8639-e1504f442d7e",
+    "isListed": true
+   },
+   {
+    "id": "7f0f3837-3433-4ffe-8842-f3dbc3b621da",
+    "title": "Head of Platform & Infrastructure Engineering",
+    "department": "Engineering",
+    "team": "Americas Engineering",
+    "workplaceType": "Remote",
+    "location": "Remote - Canada",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "Canada",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Vancouver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "British Columbia",
+        "addressCountry": "Canada",
+        "addressLocality": "Vancouver"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/7f0f3837-3433-4ffe-8842-f3dbc3b621da",
+    "isListed": true
+   },
+   {
+    "id": "95aecf44-abba-4d06-8fea-7987b6ea9db5",
+    "title": "Manager, Product Support - APAC",
+    "department": "Customer Success",
+    "team": "Technical Support",
+    "workplaceType": "Remote",
+    "location": "Australia",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "New South Wales",
+      "addressCountry": "Australia",
+      "addressLocality": "Sydney"
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Singapore",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Singapore",
+        "addressCountry": "Singapore",
+        "addressLocality": "Singapore"
+       }
+      }
+     },
+     {
+      "location": "South Korea",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "South Korea",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Philippines",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Metro Manila",
+        "addressCountry": "Philippines",
+        "addressLocality": "Manila"
+       }
+      }
+     },
+     {
+      "location": "Japan",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Tokyo",
+        "addressCountry": "Japan",
+        "addressLocality": "Tokyo"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/95aecf44-abba-4d06-8fea-7987b6ea9db5",
+    "isListed": true
+   },
+   {
+    "id": "a819e537-3a23-4615-bbf8-4ee065d7e25d",
+    "title": "HR Business Partner, EMEA",
+    "department": "People & Talent",
+    "team": "People & Talent",
+    "workplaceType": "Remote",
+    "location": "United Kingdom",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United Kingdom",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/a819e537-3a23-4615-bbf8-4ee065d7e25d",
+    "isListed": true
+   },
+   {
+    "id": "be52a88a-02c5-445f-a7c6-60c96b80f19c",
+    "title": "Mid-Market Implementation Specialist - Americas",
+    "department": "Customer Success",
+    "team": "Professional Services",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/be52a88a-02c5-445f-a7c6-60c96b80f19c",
+    "isListed": true
+   },
+   {
+    "id": "c62ec47a-8de9-4781-b1f7-563a229c4e90",
+    "title": "GTM Systems Analyst",
+    "department": "Sales",
+    "team": "Revenue Operations",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Remote - European Union",
+      "address": {
+       "postalAddress": {
+        "postalCode": "",
+        "addressRegion": "",
+        "addressCountry": "European Union",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Ireland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Ireland",
+        "addressLocality": ""
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/c62ec47a-8de9-4781-b1f7-563a229c4e90",
+    "isListed": true
+   },
+   {
+    "id": "db46ff5d-e469-4bba-b8af-c55ac04f311f",
+    "title": "Data Analytics Manager",
+    "department": "Data",
+    "team": "Data",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Austin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Texas",
+        "addressCountry": "USA",
+        "addressLocality": "Austin"
+       }
+      }
+     },
+     {
+      "location": "Los Angeles",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "USA",
+        "addressLocality": "Los Angeles"
+       }
+      }
+     },
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "USA",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "USA",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "San Francisco",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "CA",
+        "addressCountry": "USA",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "Denver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Colorado",
+        "addressCountry": "USA",
+        "addressLocality": "Denver"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/db46ff5d-e469-4bba-b8af-c55ac04f311f",
+    "isListed": true
+   },
+   {
+    "id": "debff2b9-3833-47a6-9489-de4e7ab45ee0",
+    "title": "Head of Platform & Infrastructure Engineering",
+    "department": "Engineering",
+    "team": "Americas Engineering",
+    "workplaceType": "Remote",
+    "location": "United Kingdom",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United Kingdom",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/debff2b9-3833-47a6-9489-de4e7ab45ee0",
+    "isListed": true
+   },
+   {
+    "id": "dfc35159-ffe5-4d42-bea3-552b5dc17628",
+    "title": "Enterprise Solutions Engineering Manager",
+    "department": "Sales",
+    "team": "Solutions Engineering",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/dfc35159-ffe5-4d42-bea3-552b5dc17628",
+    "isListed": true
+   },
+   {
+    "id": "f40ef345-82a8-4956-9150-193b4fdf8183",
+    "title": "Senior Product Designer",
+    "department": "Design",
+    "team": "Design",
+    "workplaceType": "Remote",
+    "location": "Remote - US",
+    "address": {
+     "postalAddress": {
+      "addressRegion": "",
+      "addressCountry": "United States",
+      "addressLocality": ""
+     }
+    },
+    "secondaryLocations": [
+     {
+      "location": "Austin",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Texas",
+        "addressCountry": "USA",
+        "addressLocality": "Austin"
+       }
+      }
+     },
+     {
+      "location": "Los Angeles",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "California",
+        "addressCountry": "USA",
+        "addressLocality": "Los Angeles"
+       }
+      }
+     },
+     {
+      "location": "Portland",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Oregon",
+        "addressCountry": "USA",
+        "addressLocality": "Portland"
+       }
+      }
+     },
+     {
+      "location": "Salt Lake City",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Utah",
+        "addressCountry": "USA",
+        "addressLocality": "Salt Lake City"
+       }
+      }
+     },
+     {
+      "location": "Waterloo",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Waterloo"
+       }
+      }
+     },
+     {
+      "location": "Boston",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Massachusetts",
+        "addressCountry": "USA",
+        "addressLocality": "Boston"
+       }
+      }
+     },
+     {
+      "location": "Remote - Canada",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "",
+        "addressCountry": "Canada",
+        "addressLocality": ""
+       }
+      }
+     },
+     {
+      "location": "Seattle",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Washington",
+        "addressCountry": "USA",
+        "addressLocality": "Seattle"
+       }
+      }
+     },
+     {
+      "location": "New York",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "New York",
+        "addressCountry": "USA",
+        "addressLocality": "New York"
+       }
+      }
+     },
+     {
+      "location": "San Francisco",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "CA",
+        "addressCountry": "USA",
+        "addressLocality": "San Francisco"
+       }
+      }
+     },
+     {
+      "location": "Vancouver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "British Columbia",
+        "addressCountry": "Canada",
+        "addressLocality": "Vancouver"
+       }
+      }
+     },
+     {
+      "location": "Denver",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Colorado",
+        "addressCountry": "USA",
+        "addressLocality": "Denver"
+       }
+      }
+     },
+     {
+      "location": "Toronto",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Ontario",
+        "addressCountry": "Canada",
+        "addressLocality": "Toronto"
+       }
+      }
+     },
+     {
+      "location": "Chicago",
+      "address": {
+       "postalAddress": {
+        "addressRegion": "Illinois",
+        "addressCountry": "USA",
+        "addressLocality": "Chicago"
+       }
+      }
+     }
+    ],
+    "jobUrl": "https://jobs.ashbyhq.com/Ashby/f40ef345-82a8-4956-9150-193b4fdf8183",
     "isListed": true
    }
   ],
   "summary": {
-   "active": 78,
-   "new": 3,
-   "removed": 1
+   "active": 65,
+   "new": 6,
+   "removed": 19
   }
  }
 }
