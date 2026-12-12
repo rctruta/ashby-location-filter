@@ -1,0 +1,23 @@
+name: Published MCP smoke
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  cold-install:
+    name: Cold install answers MCP from npm
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Published MCP server cold-install smoke test
+        run: node scripts/smoke_published_mcp.mjs
