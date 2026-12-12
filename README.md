@@ -5,7 +5,7 @@
 [![Security Posture](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Frctruta%2Fashby-location-filter%2Fbadges%2Fsec-posture.json)](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml)
 [![Snapshots Sync](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml)
 [![Version](https://img.shields.io/github/package-json/v/rctruta/ashby-location-filter?label=version&color=blue)](https://github.com/rctruta/ashby-location-filter/blob/main/package.json)
-[![npm](https://img.shields.io/npm/v/ashby-location-filter?color=cb3837&logo=npm)](https://www.npmjs.com/package/ashby-location-filter)
+[![npm](https://img.shields.io/npm/v/ashby-location-filter?color=blue&logo=npm)](https://www.npmjs.com/package/ashby-location-filter)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-official-7c3aed)](https://registry.modelcontextprotocol.io/v0/servers/io.github.rctruta%2Fashby-location-filter/versions/latest)
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://rctruta.github.io/ashby-location-filter/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](https://github.com/rctruta/ashby-location-filter/blob/main/LICENSE)

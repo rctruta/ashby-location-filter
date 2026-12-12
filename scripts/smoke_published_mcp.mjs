@@ -5,12 +5,34 @@
  * and verifies JSON-RPC 2.0 `initialize` + `tools/list` over stdio.
  */
 import { spawn } from "node:child_process";
+import { mkdtempSync, rmSync } from "node:fs";
+import os from "node:os";
+import { join } from "node:path";
 import readline from "node:readline";
+
+// Run inside an empty temp dir with an isolated npm cache so the repo's local
+// package.json (same name: "ashby-location-filter") cannot shadow the published
+// npm package during `npx` resolution.
+const workDir = mkdtempSync(join(os.tmpdir(), "ashby-mcp-smoke-"));
+const cacheDir = join(workDir, "npm-cache");
+
+function finish(code) {
+  try {
+    rmSync(workDir, { recursive: true, force: true });
+  } catch {
+    // best-effort temp dir cleanup
+  }
+  process.exit(code);
+}
 
 const child = spawn(
   "npx",
-  ["-y", "--package=ashby-location-filter", "ashby-location-filter-mcp"],
-  { stdio: ["pipe", "pipe", "pipe"] }
+  ["-y", "--package=ashby-location-filter@latest", "ashby-location-filter-mcp"],
+  {
+    cwd: workDir,
+    env: { ...process.env, npm_config_cache: cacheDir },
+    stdio: ["pipe", "pipe", "pipe"],
+  }
 );
 
 let stderrBuf = "";
@@ -22,7 +44,7 @@ const seen = new Map();
 const timer = setTimeout(() => {
   child.kill("SIGKILL");
   console.error("FAIL: MCP smoke timed out.\n", stderrBuf.slice(-1500));
-  process.exit(1);
+  finish(1);
 }, 90_000);
 
 rl.on("line", (line) => {
@@ -40,18 +62,24 @@ rl.on("line", (line) => {
     child.kill("SIGTERM");
     if (!Array.isArray(tools) || tools.length < 1) {
       console.error("FAIL: tools/list returned no tools:", JSON.stringify(seen.get(2)));
-      process.exit(1);
+      finish(1);
     }
     console.log(`PASS: ashby-location-filter-mcp answered initialize + tools/list (${tools.length} tools).`);
-    process.exit(0);
+    finish(0);
   }
+});
+
+child.on("error", (err) => {
+  clearTimeout(timer);
+  console.error(`FAIL: failed to spawn npx: ${err.message}`);
+  finish(1);
 });
 
 child.on("exit", (code) => {
   if (!seen.has(2)) {
     clearTimeout(timer);
     console.error(`FAIL: MCP server exited early with code ${code}.\n`, stderrBuf.slice(-1500));
-    process.exit(1);
+    finish(1);
   }
 });
 
