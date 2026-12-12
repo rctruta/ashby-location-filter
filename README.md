@@ -1,6 +1,7 @@
 # ashby-location-filter
 
 [![CI](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml)
+[![MCP smoke](https://github.com/rctruta/ashby-location-filter/actions/workflows/published_mcp.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/published_mcp.yml)
 [![Security Posture](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Frctruta%2Fashby-location-filter%2Fbadges%2Fsec-posture.json)](https://github.com/rctruta/ashby-location-filter/actions/workflows/ci.yml)
 [![Snapshots Sync](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml/badge.svg)](https://github.com/rctruta/ashby-location-filter/actions/workflows/update_snapshots.yml)
 [![Version](https://img.shields.io/github/package-json/v/rctruta/ashby-location-filter?label=version&color=blue)](https://github.com/rctruta/ashby-location-filter/blob/main/package.json)
@@ -11,7 +12,7 @@
 
 A multi-company job search and filtering engine tailored for public Ashby job boards. It aggregates job postings from multiple companies into a single cohesive interface, normalizes inconsistent recruiter location entries, tracks daily additions and delistings, and provides real-time multi-faceted filtering.
 
-[![ashby-location-filter MCP server](https://mcprush.com/badge/ashby-location-filter-mcp/card.svg)](https://mcprush.com/to/ashby-location-filter-mcp?ref=badge)
+[![Ashby Location Filter MCP server](https://mcprush.com/badge/ashby-location-filter-mcp-2/card.svg)](https://mcprush.com/to/ashby-location-filter-mcp-2?ref=badge)
 
 ## What Problems This Solves
 
