@@ -69,7 +69,7 @@ async function fetchLiveBoardBySlug(slug, useCache = true) {
       if (cachedRaw) {
         const cached = JSON.parse(cachedRaw);
         if (cached && cached.ts && Date.now() - cached.ts < LIVE_CACHE_TTL_MS && cached.data) {
-          return cached.data;
+          return { data: cached.data, fetchedAt: new Date(cached.ts).toISOString(), isLive: true };
         }
       }
     } catch {
@@ -77,23 +77,28 @@ async function fetchLiveBoardBySlug(slug, useCache = true) {
     }
   }
 
-  const resp = await fetch(
-    `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(slug)}`
-  );
-  if (!resp.ok) {
-    return null;
-  }
-  const data = await resp.json();
-  if (!data || !Array.isArray(data.jobs)) {
-    return null;
-  }
-
   try {
-    localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data }));
+    const resp = await fetch(
+      `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(slug)}`
+    );
+    if (!resp.ok) {
+      return null;
+    }
+    const data = await resp.json();
+    if (!data || !Array.isArray(data.jobs)) {
+      return null;
+    }
+
+    const now = Date.now();
+    try {
+      localStorage.setItem(cacheKey, JSON.stringify({ ts: now, data }));
+    } catch {
+      // Ignore storage quota errors
+    }
+    return { data, fetchedAt: new Date(now).toISOString(), isLive: true };
   } catch {
-    // Ignore storage quota errors
+    return null;
   }
-  return data;
 }
 
 async function resolveAndValidateAshbyBoard(rawInput) {
@@ -103,9 +108,9 @@ async function resolveAndValidateAshbyBoard(rawInput) {
   }
 
   for (const slug of candidates) {
-    const data = await fetchLiveBoardBySlug(slug, false);
-    if (data) {
-      return { slug, data };
+    const res = await fetchLiveBoardBySlug(slug, false);
+    if (res && res.data) {
+      return { slug, data: res.data, fetchedAt: res.fetchedAt };
     }
   }
 
@@ -241,7 +246,12 @@ function render() {
 
   const sourceContainer = document.getElementById("source-slot");
   if (sourceContainer && sourceMeta) {
-    renderSourceHeader(sourceContainer, sourceMeta);
+    renderSourceHeader(sourceContainer, sourceMeta, {
+      onRefreshLive: async () => {
+        await loadData(false);
+        render();
+      },
+    });
   }
 }
 
@@ -312,12 +322,33 @@ function onResetAll() {
   render();
 }
 
+let loadedMetaByCompany = new Map();
+
 function updateSourceMeta() {
+  const metas = state.companies
+    .map((c) => loadedMetaByCompany.get(c.id))
+    .filter(Boolean);
+  const liveCount = metas.filter((m) => m.isLive).length;
+  const snapshotDates = metas
+    .filter((m) => !m.isLive && m.downloaded)
+    .map((m) => m.downloaded)
+    .sort();
+  const liveTimestamps = metas
+    .filter((m) => m.isLive && m.downloaded)
+    .map((m) => m.downloaded)
+    .sort();
+
+  const allLive = metas.length > 0 && liveCount === metas.length;
+  const oldestSnapshot = snapshotDates.length > 0 ? snapshotDates[0] : null;
+  const latestLive = liveTimestamps.length > 0 ? liveTimestamps[liveTimestamps.length - 1] : null;
+
   sourceMeta = {
     isMultiCompany: true,
+    isLive: allLive,
+    hasFallbackSnapshot: snapshotDates.length > 0,
     companyCount: state.companies.length,
     boardNames: state.companies.map((c) => c.name).join(", "),
-    downloaded: new Date().toISOString(),
+    downloaded: allLive ? latestLive : oldestSnapshot || latestLive || null,
   };
 }
 
@@ -328,7 +359,7 @@ async function onAddCompany(rawInput) {
   render();
 
   try {
-    const { slug, data } = await resolveAndValidateAshbyBoard(rawInput);
+    const { slug, data, fetchedAt } = await resolveAndValidateAshbyBoard(rawInput);
 
     const existing = state.companies.find((c) => c.id.toLowerCase() === slug);
     if (existing) {
@@ -360,6 +391,7 @@ async function onAddCompany(rawInput) {
     writeUserPrefs(prefs);
 
     state.companies.push(companyEntry);
+    loadedMetaByCompany.set(companyEntry.id, { isLive: true, downloaded: fetchedAt });
     const listed = (data.jobs || []).filter(
       (j) => j.isListed === true || j.isListed === undefined
     );
@@ -405,6 +437,7 @@ function onRemoveCompany(companyId) {
   writeUserPrefs(prefs);
 
   state.companies = state.companies.filter((c) => c.id.toLowerCase() !== idLow);
+  loadedMetaByCompany.delete(companyId);
   allJobs = allJobs.filter((j) => !j.company || j.company.id.toLowerCase() !== idLow);
   state.selectedCompanies.delete(companyId);
   if (state.selectedCompanies.size === 0 && state.companies.length > 0) {
@@ -429,18 +462,35 @@ async function onRestoreDefaultCompanies() {
   render();
 }
 
-async function loadData() {
+async function loadData(useCache = true) {
+  loadedMetaByCompany = new Map();
   const results = await Promise.all(
     state.companies.map(async (c) => {
       try {
-        if (c.isCustom || !c.snapshot) {
-          const data = await fetchLiveBoardBySlug(c.id, true);
-          return { company: c, data: data || { jobs: [] } };
+        // Fetch live from Ashby's public Posting API first for all real companies
+        if (!c.test_only) {
+          const liveRes = await fetchLiveBoardBySlug(c.id, useCache);
+          if (liveRes && liveRes.data) {
+            loadedMetaByCompany.set(c.id, {
+              isLive: true,
+              downloaded: liveRes.fetchedAt,
+            });
+            return { company: c, data: liveRes.data };
+          }
         }
-        const resp = await fetch(`${c.snapshot}?_=${Date.now()}`);
-        if (!resp.ok) return { company: c, data: { jobs: [] } };
-        const data = await resp.json();
-        return { company: c, data };
+        // Fallback to committed snapshot (or synthetic test_only fixture)
+        if (c.snapshot) {
+          const resp = await fetch(`${c.snapshot}?_=${Date.now()}`);
+          if (resp.ok) {
+            const data = await resp.json();
+            loadedMetaByCompany.set(c.id, {
+              isLive: false,
+              downloaded: data.source?.downloaded || null,
+            });
+            return { company: c, data };
+          }
+        }
+        return { company: c, data: { jobs: [] } };
       } catch (e) {
         console.warn(`Failed to load board for ${c.name}:`, e);
         return { company: c, data: { jobs: [] } };
