@@ -39,7 +39,7 @@
     "server.json"
   ],
   "scripts": {
-    "test": "node --test tests/test_location_normalizer.mjs tests/test_mcp_server_start.mjs tests/test_location_rows.mjs"
+    "test": "node --test tests/test_location_normalizer.mjs tests/test_mcp_server_start.mjs tests/test_location_rows.mjs tests/test_source_header.mjs"
   },
   "keywords": [
     "ashby",
