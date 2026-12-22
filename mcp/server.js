@@ -23,6 +23,7 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(ROOT_DIR, "docs", "data", "manifest.json");
 const DATA_DIR = path.join(ROOT_DIR, "docs", "data");
 const PKG = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "package.json"), "utf8"));
+const FETCH_USER_AGENT = "ashby-location-filter-mcp";
 const SLUG_RE = /^[a-z0-9_-]+$/;
 
 const DEFAULT_COMPANIES = [
@@ -172,7 +173,7 @@ async function loadCompanyJobs(companySlug, trackedCompanies) {
   const url = `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(cleanSlug)}`;
   const resp = await fetch(url, {
     redirect: "error",
-    headers: { "User-Agent": `ashby-location-filter-mcp/${PKG.version}` },
+    headers: { "User-Agent": FETCH_USER_AGENT },
   });
   if (!resp.ok) {
     throw new Error(`Ashby API returned HTTP ${resp.status} for company '${cleanSlug}'`);

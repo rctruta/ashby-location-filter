@@ -30,7 +30,7 @@ try {
 // Recruiter decorator removal pattern: (HQ), [Hybrid], (Office), [Remote], etc.
 // Leading/trailing whitespace is normalized by stripDecorators() to avoid O(N^2) backtracking.
 const DECORATORS_REGEX =
-  /\[[^\]]*\]|\((?:hq|headquarters|office|tech hub|hybrid|remote|onsite|on-site|americas|emea|apac|latam|flex)[^)]*\)/gi;
+  /\[[^\[\]]*\]|\((?:hq|headquarters|office|tech hub|hybrid|remote|onsite|on-site|americas|emea|apac|latam|flex)[^()]*\)/gi;
 
 // ============================================================================
 // 2. Normalization Functions
@@ -121,7 +121,7 @@ export function classifyScope(rawLocation, country = null) {
       .replace(/^anywhere\s+(in\s+)?/i, "")
       .replace(/^remote\s*/i, "")
       .replace(/^[-–—_,() ]+/, "")
-      .replace(/\[.*?\]|\(.*?\)/g, "")
+      .replace(/\[[^\[\]]*\]|\([^()]*\)/g, "")
       .replace(/[.\-_]+$/, "")
       .trim();
 
@@ -344,7 +344,10 @@ export function extractAshbyCandidates(input) {
   // 3. Plain company name or slug (e.g. "Influx Data", "Linear", "OpenAI")
   const lower = trimmed.toLowerCase();
   const compact = lower.replace(/[^a-z0-9]/g, "");
-  const hyphenated = lower.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  let hyphenated = lower.replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "");
+  while (hyphenated.endsWith("-")) {
+    hyphenated = hyphenated.slice(0, -1);
+  }
   const rawSlug = lower.replace(/[^a-z0-9_.-]/g, "");
 
   return [...new Set([rawSlug, compact, hyphenated].filter(Boolean))];

@@ -257,3 +257,21 @@ test("extractAshbyCandidates handles names, website URLs, and Ashby API/board UR
   assert.deepEqual(extractAshbyCandidates("Influx Data"), ["influxdata", "influx-data"]);
   assert.deepEqual(extractAshbyCandidates(""), []);
 });
+
+test("location normalizer stays linear-time on pathological repeated delimiters (ReDoS regression)", () => {
+  const start = performance.now();
+  const manyBrackets = "[".repeat(20000);
+  const manyParens = "(hq".repeat(10000);
+  const manyHyphens = "-".repeat(20000) + "a" + "-".repeat(20000);
+
+  assert.equal(stripDecorators(manyBrackets), manyBrackets);
+  assert.equal(stripDecorators(manyParens), manyParens);
+  assert.equal(classifyScope("remote " + manyBrackets), "country");
+  assert.equal(classifyScope("remote " + "(".repeat(20000)), "country");
+  const candidates = extractAshbyCandidates(manyHyphens);
+  assert.ok(candidates.includes("a"));
+  assert.equal(candidates[candidates.length - 1], "a");
+
+  const elapsedMs = performance.now() - start;
+  assert.ok(elapsedMs < 500, `Expected linear-time normalization (<500ms), got ${elapsedMs.toFixed(1)}ms`);
+});
