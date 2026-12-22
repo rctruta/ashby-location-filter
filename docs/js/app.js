@@ -18,6 +18,8 @@ const state = {
   customLoading: false,
   customError: null,
   customSuccess: null,
+  isRefreshing: false,
+  refreshNotice: null,
   groupMode: "department", // "company" | "department" | "location" | "flat"
   search: "",
   loc: { kind: "all" },
@@ -75,11 +77,18 @@ async function fetchLiveBoardBySlug(slug, useCache = true) {
     } catch {
       // Ignore cache read errors
     }
+  } else {
+    try {
+      localStorage.removeItem(cacheKey);
+    } catch {
+      // Ignore storage errors
+    }
   }
 
   try {
     const resp = await fetch(
-      `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(slug)}`
+      `https://api.ashbyhq.com/posting-api/job-board/${encodeURIComponent(slug)}`,
+      useCache ? undefined : { cache: "no-store" }
     );
     if (!resp.ok) {
       return null;
@@ -247,9 +256,36 @@ function render() {
   const sourceContainer = document.getElementById("source-slot");
   if (sourceContainer && sourceMeta) {
     renderSourceHeader(sourceContainer, sourceMeta, {
+      isRefreshing: state.isRefreshing,
+      refreshNotice: state.refreshNotice,
       onRefreshLive: async () => {
-        await loadData(false);
+        if (state.isRefreshing) return;
+        state.isRefreshing = true;
+        state.refreshNotice = null;
         render();
+        try {
+          await loadData(false);
+          const liveBoards = [...loadedMetaByCompany.values()].filter((m) => m.isLive).length;
+          if (liveBoards > 0) {
+            state.refreshNotice = {
+              kind: "ok",
+              text: `Refreshed ${liveBoards} live board${liveBoards === 1 ? "" : "s"} (${allJobs.length} jobs)`,
+            };
+          } else {
+            state.refreshNotice = {
+              kind: "warn",
+              text: "Live API unreachable — showing fallback snapshot",
+            };
+          }
+        } catch {
+          state.refreshNotice = {
+            kind: "warn",
+            text: "Refresh failed — showing cached data",
+          };
+        } finally {
+          state.isRefreshing = false;
+          render();
+        }
       },
     });
   }
